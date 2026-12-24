@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.tar
+*.tar.gz
+*.zip
+*.pdb
+*.cif
+*.bin
+*.pred
+*.fasta
+*.fa
+*.log
