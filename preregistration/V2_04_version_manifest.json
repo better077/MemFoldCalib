@@ -1,0 +1,147 @@
+{
+  "manifest_type": "V2_04_E7_COMPLETE_NON_INFERENTIAL_VERSION_FREEZE",
+  "created_utc": "2026-12-24T15:52:48.929153+00:00",
+  "hostname": "em-Precision-Tower-7910",
+  "archives": {
+    "bfvd_foldseekdb": {
+      "bytes": 10441759143,
+      "sha256": "bdaa674c10b30a9598c349f805b000f1ed18314eed9076e3292be001dafe3a84",
+      "official_head": {
+        "url": "https://bfvd.steineggerlab.workers.dev/bfvd_foldseekdb.tar.gz",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      "note": "Official workers.dev directory publishes no SHA-256/MD5 checksum file."
+    },
+    "bfvd_v3_metadata": {
+      "bytes": 240716669,
+      "sha256": "7e275b35f12f12340df4d665bf75de92ce67e2f9b643933b9af614edf2b9a5f2",
+      "official_head": {
+        "url": "https://bfvd.steineggerlab.workers.dev/bfvd_v3_metadata.tsv.tar.gz",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
+      }
+    },
+    "uniprot_sprot_fasta_gz": {
+      "bytes": 93867502,
+      "sha256": "ee99d69f61547d4730fb5e3f71fa574447fbf51f7e841704a3b0f18b98321ac5"
+    }
+  },
+  "unpacked_primary_db_hashes": {
+    "bfvd": {
+      "bytes": 1604487004,
+      "sha256": "43a5add6cb305c437f07a86d069cecf4fdf178ae382bb070faceda9bec08cf17"
+    },
+    "bfvd_ss": {
+      "bytes": 1604487004,
+      "sha256": "48e48eba2ab76b7d8ac4ff13593903ae798961f23e13fe226af425bef173ff28"
+    },
+    "bfvd_ca": {
+      "bytes": 9619393909,
+      "sha256": "e385a705d434b65f81656f5a89fcf0bca5434fde8a407dcae143dc7e9c79a895"
+    },
+    "bfvd_taxonomy": {
+      "bytes": 828002326,
+      "sha256": "7126b342a6a96b47fd288a8be0b89c508c83d402a207de4e6f628320545d72d3"
+    },
+    "bfvd_mapping": {
+      "bytes": 86455433,
+      "sha256": "53c7fe3d9f3416525cb3ea522193afd5a7d44ed3b64b8eb1c56b75c46fbf4366"
+    },
+    "bfvd_h": {
+      "bytes": 238340304,
+      "sha256": "629b32a60ffbfa879d62036d2d660ef28410f3643c25a9c017da291d9275fa17"
+    }
+  },
+  "coordinates_plddt_rule": "bfvd_ca stores CA coords only (B-factor=0.00); candidate-level full PDB/CIF archived with per-file URL, bytes & SHA-256 upon Gate 3+6 pass.",
+  "metadata_audit_E10": {
+    "n_rows": 5776417,
+    "model_counts": {
+      "ColabFold-AF2": 5735893,
+      "ProteinTTT": 40524
+    },
+    "plddt_bins": {
+      "ge70": 4351666,
+      "50_69.9": 1180559,
+      "lt50": 244192
+    },
+    "plddt_q10_25_50_75_90": [
+      60.18,
+      70.19,
+      79.61,
+      86.92,
+      91.65
+    ],
+    "ictv_id_missing": 1428042,
+    "host_both_missing": 1418115,
+    "length_bins": {
+      "Bin0_le60": 500691,
+      "Bin1_61_95": 763083,
+      "Bin2_96_155": 1202803,
+      "Bin3_156_250": 1024010,
+      "Bin4_gt250": 2285830
+    },
+    "n_dsrna_total": 85992,
+    "n_dsrna_hc_nr30_queries": 686
+  },
+  "nr30_cascaded_clustering_E3": {
+    "method": "mmseqs linclust 90% (-c 0.80) -> mmseqs cluster 30% (-c 0.80)",
+    "n_members": 5776417,
+    "n_unique_clusters": 532736,
+    "n_hc_colabfold_clusters": 313021,
+    "pilot_seed": 20260401,
+    "n_pilot_1pct": 5327,
+    "n_confirmatory_99pct": 527409,
+    "cluster_tsv_sha256": "c63decb4620fdd684c308280cebe72c005325aad455a1260976850865148267d"
+  },
+  "software_versions": {
+    "python": "3.10.22",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "pandas": "2.3.3",
+    "foldseek": "11.b853a93",
+    "mmseqs": "20.ae60e",
+    "USalign": "********************************************************************",
+    "hhsearch": "HHsearch 3.3.0",
+    "hhblits": "HHblits 3.3.0:",
+    "tmbed": "1.0.2",
+    "memfoldcalib": "0.1.1",
+    "dalilite_installed": true
+  },
+  "sap_sha256": "2ab3d3b2792c0d6f0355b24f38924d785ff9c841661be2844cf2cd5733ae3b1f",
+  "part1_sha256_manifests": {
+    "v2_03_definitive_benchmark/V2_03d_01_SHA256.tsv": "6098e658be3ecb27eaf5c44356f643cb2e17a13bb5503ca65fed6b60fcba2a5a",
+    "v2_03_definitive_benchmark/eval_ablation/V2_03d_02_SHA256.tsv": "4c33f15cb8552994f2352d27334a69b99e51ec63fb02191bb0eca7cd2c6db6eb",
+    "v2_03_definitive_benchmark/eval_r1_r7/V2_03e_SHA256.tsv": "2fb142584ece0132f3b94f6473daef4927267b0790032bf241b66dada6905a2a",
+    "v2_03_definitive_benchmark/eval_r8_dali/V2_03f_02_SHA256.tsv": "8cf0a16eac6f83ccd090c2dd620ad479b68626c1f51a0b6733b0a0877d75f2fc",
+    "v2_03_definitive_benchmark/eval_r8_decoy_comparison/V2_03f_03_SHA256.tsv": "46d0f159ca5bd072523360efd8fd51f3d48d49d4095ce10d39e4cd5a4da0a38d",
+    "v2_03_definitive_benchmark/eval_r8_deep_prof/V2_03f_01_SHA256.tsv": "563ebc7f77f9b271d1ebfe6046dbd8950a3f5b066e0a4acf550f9d819e9f36cd"
+  },
+  "v2_04_scripts_sha256": {
+    "V2_04_00_dryrun_sap_v31_on_part1.py": "ba6bd42fabcac65d2813fce0995ca63c91960a3a48d91397ced0a3c4b9deca6f",
+    "V2_04_00b_dryrun_sap_v312_on_part1.py": "0bace0ae0f9c7f2068821b791ffece3be68d6e7a26a5435673ac1c941d8e5b03",
+    "V2_04_00c_dryrun_sap_v313_on_part1.py": "35df2741fa3e7e10d5448ca868c70fc91e034aff9725a02d4514f6b420ef6faf",
+    "V2_04_01_bfvd_unpack_and_freeze_manifest.py": "e21f0709628ac7ec4ad6d2153aeb3ee58313525f10fc3e6bc1d0d62a6f34a24e",
+    "V2_04_02_bfvd_v3_prep_nr30_and_manifests.py": "dff17402abc0db05660e0e1f409e2949f29e955c51c041eabb1baab6d61f801f",
+    "V2_04_03_build_frozen_spikein_and_decoy_manifests.py": "5d14bf693561cc8acacbbbe09d2ac4340b67cb24d522ec9b8db6b37825aad735"
+  },
+  "query_manifest_sha256": "627ae7e3dbdde658adda9c8f23de4c6f32aa2d3b758ec4afc7a7972716640dd6",
+  "spikein_manifest_sha256": "f20194403bd6eb841b546af6e7456751582eaf46797dafc7a014fda6936edfa2",
+  "github_release_zenodo_doi": "PENDING_GITHUB_RELEASE_CREATION",
+  "confirmatory_search_executed": false,
+  "spikein_viral_manifest_sha256": "f20194403bd6eb841b546af6e7456751582eaf46797dafc7a014fda6936edfa2",
+  "spikein_viral_pairs_sha256": "6ce1a0919aba37c70fae3e6a7c934ab1293a78480d4f83d549aa24efddec0e17",
+  "spikein_exclude_from_decoys_sha256": "12830db4fcc7433705fc634a3ffc4a5406ca4aee77491136106655dbad6f1285",
+  "spikein_tierB_manifest_sha256": "c1ff81bf1532fb3303365bd873bac5bc0125e855515838ed4f3028c7635ff29a",
+  "spikein_tierB_fasta_sha256": "8a325f576f2b3bd22b9a9a3e02f285997014f63ec06e6242d72e2a41bb73f886",
+  "spikein_summary": {
+    "seed": 20260405,
+    "updated_utc": "2026-12-24T15:53:18.801565+00:00",
+    "viral_n_sfams": 11,
+    "viral_n_reps": 63,
+    "viral_n_pairs": 153,
+    "viral_membrane_sfams": 1,
+    "tierB_n_sfams": 7,
+    "tierB_n_unique_proteins": 55,
+    "tierB_n_pairs": 54,
+    "tierB_colabfold_status": "PENDING_LOCAL_A4000_COLABFOLD_BATCH"
+  }
+}

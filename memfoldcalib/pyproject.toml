@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memfoldcalib"
+version = "0.1.1"
+description = "Topology-stratified statistical calibration for short and polytopic membrane protein structure searches."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    {name = "Duplornaviricota StructEvo Contributors"}
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+]
+
+[project.scripts]
+memfoldcalib = "memfoldcalib.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["memfoldcalib*"]

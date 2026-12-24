@@ -1,0 +1,687 @@
+accession,length,len_bin,plddt,model,basemsa,loganmsa,taxid,ictv_id,host_cat,taxname,is_nr30_rep,is_hc_colabfold
+Q1HM07,59,Bin0_le60,80.4,ColabFold-AF2,417,421,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A059PJ54,347,Bin4_gt250,74.5,ColabFold-AF2,294,301,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+S6C740,827,Bin4_gt250,84.84,ColabFold-AF2,114,268,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0AAU7LKF3,196,Bin3_156_250,84.46,ColabFold-AF2,93,179,3138861,NA,NA,Muraenolepis reovirus,1,1
+A0A888VR04,871,Bin4_gt250,87.0,ColabFold-AF2,105,108,2806431,NA,NA,Veiled chameleon orthoreovirus,1,1
+Q5ZMX2,116,Bin2_96_155,79.7,ColabFold-AF2,122,123,198038,ICTV19982433,vertebrates,Goose reovirus,1,1
+A0A1L6KW58,99,Bin2_96_155,75.21,ColabFold-AF2,114,120,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A220QLY9,84,Bin1_61_95,84.69,ColabFold-AF2,288,295,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A1L6KW67,212,Bin3_156_250,71.64,ColabFold-AF2,164,170,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+A0AAU7E2L4,759,Bin4_gt250,74.78,ColabFold-AF2,52,299,3141894,NA,NA,Mops bat reovirus,1,1
+B5A1N4,38,Bin0_le60,85.53,ColabFold-AF2,3,4,544572,NA,NA,Skunk orthoreovirus,1,1
+A0A514K3E7,263,Bin4_gt250,91.88,ColabFold-AF2,65,68,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A650D786,854,Bin4_gt250,76.1,ColabFold-AF2,70,77,2682576,ICTV202420630,vertebrates,Rotavirus L,1,1
+V6BQW6,35,Bin0_le60,81.17,ColabFold-AF2,37,38,40050,ICTV19740117,"invertebrates, vertebrates",African horse sickness virus (AHSV) (Orbivirus alphaequi),1,1
+A0A7R7DY97,254,Bin4_gt250,75.86,ColabFold-AF2,144,154,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A2P1E8U1,422,Bin4_gt250,71.62,ColabFold-AF2,199,206,45029,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 16,1,1
+A0A096XE49,385,Bin4_gt250,83.2,ColabFold-AF2,78,84,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A060IER9,51,Bin0_le60,84.84,ColabFold-AF2,53,54,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A3G1DLK7,48,Bin0_le60,85.95,ColabFold-AF2,44,48,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A4D6BQA5,297,Bin4_gt250,78.39,ColabFold-AF2,28,29,1577805,NA,NA,Atlantic halibut reovirus,1,1
+B5TQW2,103,Bin2_96_155,89.37,ColabFold-AF2,110,112,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A513QBC2,408,Bin4_gt250,76.84,ColabFold-AF2,160,170,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+G0YZM3,676,Bin4_gt250,75.44,ColabFold-AF2,94,99,75888,ICTV19982434,vertebrates,Baboon orthoreovirus,1,1
+A0AB38Z1Q3,282,Bin4_gt250,74.96,ColabFold-AF2,9269,11687,3078410,NA,NA,Maritaca reovirus,1,1
+A0A0H4LY56,1188,Bin4_gt250,76.91,ColabFold-AF2,50,112,1670669,NA,NA,Lutzomyia reovirus 1,1,1
+A0A0P0J530,89,Bin1_61_95,80.99,ColabFold-AF2,68,73,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A9W3LIL1,419,Bin4_gt250,85.44,ColabFold-AF2,87,92,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+S4U3T2,28,Bin0_le60,88.49,ColabFold-AF2,63,65,1307507,ICTV19780598,vertebrates,Rotavirus A RVA/Human/India/HLD 132/2011,1,1
+C0M037,126,Bin2_96_155,96.33,ColabFold-AF2,238,240,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+D7R9R7,38,Bin0_le60,77.68,ColabFold-AF2,12,15,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A0C4FSR9,274,Bin4_gt250,73.98,ColabFold-AF2,194,199,45032,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 9,1,1
+A0A7R7D3W5,181,Bin3_156_250,81.28,ColabFold-AF2,212,219,248911,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 7,1,1
+B6UR69,120,Bin2_96_155,80.42,ColabFold-AF2,65,68,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+K7NV61,97,Bin2_96_155,84.32,ColabFold-AF2,212,219,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+Q8VA29,229,Bin3_156_250,85.3,ColabFold-AF2,292,299,35333,ICTV19780598,vertebrates,Bovine rotavirus A,1,1
+B3SRY2,25,Bin0_le60,89.71,ColabFold-AF2,46,47,578830,ICTV19780598,vertebrates,Rotavirus A (isolate RVA/Human/United States/WI61/1983/G9P1A[8]) (RV-A),1,1
+A0A6M4C051,76,Bin1_61_95,92.91,ColabFold-AF2,8,10,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A1L5J0L9,1460,Bin4_gt250,75.02,ColabFold-AF2,76,136,1927831,NA,NA,Sclerotinia sclerotiorum reovirus 1,1,1
+B5L4H3,268,Bin4_gt250,77.05,ColabFold-AF2,87,90,36421,ICTV19740117,"invertebrates, vertebrates",African horse sickness virus 4 (AHSV-4),1,1
+A0A888W272,389,Bin4_gt250,82.98,ColabFold-AF2,85,89,2806431,NA,NA,Veiled chameleon orthoreovirus,1,1
+A0A6M3R629,688,Bin4_gt250,88.88,ColabFold-AF2,253,268,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+C7E1V4,283,Bin4_gt250,74.26,ColabFold-AF2,165,170,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+H9LI48,181,Bin3_156_250,86.74,ColabFold-AF2,100,105,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0AB38Z1Q2,217,Bin3_156_250,83.61,ColabFold-AF2,9423,11878,3078408,NA,NA,Jururu reovirus,1,1
+A0A3Q8TMC7,165,Bin3_156_250,74.54,ColabFold-AF2,55,58,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A1C7A6E2,498,Bin4_gt250,70.61,ColabFold-AF2,299,308,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A2L0VWJ2,173,Bin3_156_250,88.49,ColabFold-AF2,174,179,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A3G1ST92,9,Bin0_le60,79.68,ColabFold-AF2,2,3,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A514D4K8,86,Bin1_61_95,79.55,ColabFold-AF2,4,8,2584979,NA,NA,Cystoviridae sp,1,1
+A0A8D5Z6D2,258,Bin4_gt250,72.3,ColabFold-AF2,87,91,2747484,NA,NA,Hirame aquareovirus,1,1
+A0A0K1W3B6,229,Bin3_156_250,75.95,ColabFold-AF2,77,83,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+Q6WNU9,85,Bin1_61_95,78.67,ColabFold-AF2,97,100,35332,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 20,1,1
+A0A3G1DLK6,142,Bin2_96_155,70.64,ColabFold-AF2,35,39,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+E7CF35,112,Bin2_96_155,74.12,ColabFold-AF2,93,96,263595,ICTV19780598,vertebrates,Rotavirus G10,1,1
+A0A513QA96,107,Bin2_96_155,78.34,ColabFold-AF2,63,65,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A1Z2YAI1,282,Bin4_gt250,74.13,ColabFold-AF2,160,164,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A8F8AL33,229,Bin3_156_250,75.81,ColabFold-AF2,66,71,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q6UNA8,67,Bin1_61_95,76.01,ColabFold-AF2,67,69,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+Q0MSS4,173,Bin3_156_250,85.05,ColabFold-AF2,223,230,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A6G9KHB2,1221,Bin4_gt250,86.35,ColabFold-AF2,83,204,2720485,NA,NA,Erinnyis ello cypovirus 2,1,1
+A0AAX3DAM7,565,Bin4_gt250,77.79,ColabFold-AF2,80,81,2985555,NA,NA,Mono Lake orbivirus,1,1
+A0A888WL23,281,Bin4_gt250,82.79,ColabFold-AF2,69,72,2806431,NA,NA,Veiled chameleon orthoreovirus,1,1
+Q8JTB6,661,Bin4_gt250,84.57,ColabFold-AF2,88,94,56095,ICTV19951998,vertebrates,Striped bass reovirus,1,1
+Q85666,12,Bin0_le60,74.46,ColabFold-AF2,2,3,10886,ICTV19982435,vertebrates,Reovirus type 3 (strain Dearing) (T3D) (Mammalian orthoreovirus 3),1,1
+D7R9P3,283,Bin4_gt250,76.41,ColabFold-AF2,12,46,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A513QAL0,108,Bin2_96_155,77.53,ColabFold-AF2,100,103,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0SQF7,197,Bin3_156_250,76.7,ColabFold-AF2,71,74,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0A513QB69,318,Bin4_gt250,82.95,ColabFold-AF2,76,78,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A6G7K4X2,71,Bin1_61_95,76.53,ColabFold-AF2,135,138,35333,ICTV19780598,vertebrates,Bovine rotavirus A,1,1
+A0A5B9N270,707,Bin4_gt250,75.61,ColabFold-AF2,83,86,2587490,NA,NA,Chinook aquareovirus,1,1
+Q8V5E3,438,Bin4_gt250,72.05,ColabFold-AF2,96,98,179877,ICTV19982435,vertebrates,Mammalian orthoreovirus 4 Ndelle,1,1
+A0A0A7E7T8,662,Bin4_gt250,80.98,ColabFold-AF2,811,2923,1577776,NA,NA,Dendrolimus punctatus cypovirus 22,1,1
+A0A9W3LBL0,360,Bin4_gt250,85.51,ColabFold-AF2,80,83,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+A0A3G1U0N6,266,Bin4_gt250,82.73,ColabFold-AF2,99,100,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+M1GUG2,261,Bin4_gt250,85.35,ColabFold-AF2,123,125,912116,NA,NA,Orbivirus JKT-8132,1,1
+A0A3G1DHL9,666,Bin4_gt250,70.18,ColabFold-AF2,93,96,2170064,ICTV20175927,invertebrates,Mahlapitsi orthoreovirus,1,1
+D0E7J5,159,Bin3_156_250,74.82,ColabFold-AF2,119,122,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0A1S6YKA3,381,Bin4_gt250,84.43,ColabFold-AF2,109,222,1925745,NA,NA,Bat orbivirus,1,1
+A0A161IM49,302,Bin4_gt250,89.18,ColabFold-AF2,128,138,73036,ICTV19780598,vertebrates,Rotavirus G3,1,1
+Q7T6W6,85,Bin1_61_95,77.57,ColabFold-AF2,437,442,10937,NA,NA,Equine rotavirus,1,1
+Q91RA4,1288,Bin4_gt250,87.57,ColabFold-AF2,104,108,10885,ICTV19982435,vertebrates,Reovirus type 2 (strain D5/Jones) (T2J) (Mammalian orthoreovirus 2),1,1
+Q80GP4,22,Bin0_le60,83.19,ColabFold-AF2,53,55,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A346M2W5,112,Bin2_96_155,78.16,ColabFold-AF2,19,20,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A513QAG5,161,Bin3_156_250,74.2,ColabFold-AF2,32,35,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A2U8UVG8,233,Bin3_156_250,90.09,ColabFold-AF2,126,134,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A513QAT3,161,Bin3_156_250,73.97,ColabFold-AF2,165,190,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A1S6XXK2,260,Bin4_gt250,70.23,ColabFold-AF2,53,59,1637496,ICTV20165424,vertebrates,Rotavirus I,1,1
+A0A5Q2V4B1,318,Bin4_gt250,89.61,ColabFold-AF2,87,97,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A513QAC7,341,Bin4_gt250,83.48,ColabFold-AF2,70,72,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A0F6QPP7,190,Bin3_156_250,76.3,ColabFold-AF2,76,82,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+A0S635,96,Bin2_96_155,80.45,ColabFold-AF2,367,372,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A514D210,158,Bin3_156_250,89.84,ColabFold-AF2,3,150,2584979,NA,NA,Cystoviridae sp,1,1
+A0A5H2QB22,189,Bin3_156_250,88.34,ColabFold-AF2,87,93,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+B5A1N3,201,Bin3_156_250,79.58,ColabFold-AF2,99,100,544572,NA,NA,Skunk orthoreovirus,1,1
+H2EUS6,136,Bin2_96_155,73.54,ColabFold-AF2,179,184,238101,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus 6,1,1
+A0A1V0CJY4,530,Bin4_gt250,80.44,ColabFold-AF2,163,261,36423,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 3,1,1
+A0A8E8PHT3,335,Bin4_gt250,70.54,ColabFold-AF2,62,64,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+A0A0S2KU16,351,Bin4_gt250,81.57,ColabFold-AF2,164,169,538121,ICTV19982435,vertebrates,Mammalian orthoreovirus 2,1,1
+A0A0C4W310,350,Bin4_gt250,88.16,ColabFold-AF2,111,117,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+E9M0F1,224,Bin3_156_250,75.28,ColabFold-AF2,89,94,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+A0A650D7Q4,128,Bin2_96_155,71.13,ColabFold-AF2,129,130,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0AAU7LKG4,316,Bin4_gt250,88.69,ColabFold-AF2,96,98,3138863,NA,NA,Spot-less plunderfish reovirus,1,1
+A0A513QAA2,226,Bin3_156_250,76.44,ColabFold-AF2,76,78,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+Q7TDB6,1354,Bin4_gt250,78.75,ColabFold-AF2,90,175,230407,ICTV20041970,fungi,Cryphonectria parasitica mycoreovirus 1 (strain 9B21) (CpMYRV-1),1,1
+Q85673,17,Bin0_le60,78.44,ColabFold-AF2,3,4,10886,ICTV19982435,vertebrates,Reovirus type 3 (strain Dearing) (T3D) (Mammalian orthoreovirus 3),1,1
+Q85719,17,Bin0_le60,74.16,ColabFold-AF2,14,15,10886,ICTV19982435,vertebrates,Reovirus type 3 (strain Dearing) (T3D) (Mammalian orthoreovirus 3),1,1
+Q83860,1223,Bin4_gt250,72.41,ColabFold-AF2,59,73,33724,ICTV19991562,invertebrates,Nilaparvata lugens reovirus,1,1
+K7NW26,176,Bin3_156_250,73.63,ColabFold-AF2,199,206,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+A0A513QAK1,70,Bin1_61_95,81.02,ColabFold-AF2,68,70,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+K7NW35,150,Bin2_96_155,84.17,ColabFold-AF2,214,221,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+A0A8E4SE09,550,Bin4_gt250,73.89,ColabFold-AF2,359,395,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A8K1I2X5,392,Bin4_gt250,72.86,ColabFold-AF2,192,197,464979,NA,NA,Middle Point orbivirus,1,1
+S5YS33,140,Bin2_96_155,74.88,ColabFold-AF2,68,69,226613,ICTV20041996,vertebrates,Reptilian orthoreovirus,1,1
+A0A5B8YTB1,94,Bin1_61_95,85.96,ColabFold-AF2,230,232,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A891IU74,36,Bin0_le60,87.38,ColabFold-AF2,72,74,1906931,NA,NA,Human rotavirus,1,1
+A0A173G2Q5,89,Bin1_61_95,72.32,ColabFold-AF2,68,70,1340801,NA,NA,Bat rotavirus,1,1
+A0A513QAV2,185,Bin3_156_250,72.99,ColabFold-AF2,108,110,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+B5AAV2,190,Bin3_156_250,71.25,ColabFold-AF2,507,512,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+G3CKN5,112,Bin2_96_155,71.53,ColabFold-AF2,117,120,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q4F9J7,226,Bin3_156_250,86.88,ColabFold-AF2,100,104,94967,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 4,1,1
+B6F0W0,15,Bin0_le60,72.76,ColabFold-AF2,3,4,524890,NA,NA,Ostrich orthoreovirus Ost1,1,1
+A0A0A7ERY5,1082,Bin4_gt250,88.58,ColabFold-AF2,94,100,1577805,NA,NA,Atlantic halibut reovirus,1,1
+A0AB38Z290,223,Bin3_156_250,76.29,ColabFold-AF2,3777,5638,3078413,NA,NA,Piquete sedoreovirus,1,1
+A0A513QBA4,243,Bin3_156_250,81.91,ColabFold-AF2,62,64,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A7D6C6J8,147,Bin2_96_155,77.29,ColabFold-AF2,178,183,94967,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 4,1,1
+A0A514D735,185,Bin3_156_250,73.17,ColabFold-AF2,226,442,2584979,NA,NA,Cystoviridae sp,1,1
+A0A8K1M858,153,Bin2_96_155,88.14,ColabFold-AF2,6,7,2789658,ICTV202420218,invertebrates,Callinectes sapidus reovirus 2,1,1
+A0A6G5YMD4,129,Bin2_96_155,74.64,ColabFold-AF2,139,272,2584979,NA,NA,Cystoviridae sp,1,1
+K4ENM0,26,Bin0_le60,77.45,ColabFold-AF2,81,83,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+K4EP39,53,Bin0_le60,78.0,ColabFold-AF2,54,60,10942,ICTV19911425,vertebrates,Rotavirus B (isolate RVB/Human/China/ADRV/1982) (RV-B) (Rotavirus B (isolate adult diarrhea rotavirus)),1,1
+Q65746,507,Bin4_gt250,78.18,ColabFold-AF2,216,223,45032,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 9,1,1
+A0AAE9HF91,447,Bin4_gt250,88.9,ColabFold-AF2,135,1839,2933671,NA,NA,Bactrocera dorsalis orbivirus isolate Bt,1,1
+U3PPX3,184,Bin3_156_250,89.67,ColabFold-AF2,89,92,1388882,NA,NA,Cangyuan orthoreovirus,1,1
+A0A0M4B6B1,331,Bin4_gt250,79.79,ColabFold-AF2,147,158,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q86262,29,Bin0_le60,71.59,ColabFold-AF2,9,10,35336,ICTV19780598,vertebrates,Rotavirus G4,1,1
+H6BDY2,362,Bin4_gt250,72.59,ColabFold-AF2,3,17,1004049,NA,NA,Spissistilus festinus reovirus,1,1
+A6N1V8,116,Bin2_96_155,94.2,ColabFold-AF2,54,60,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A1L6KWB8,136,Bin2_96_155,76.84,ColabFold-AF2,125,131,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+Q9IVI2,87,Bin1_61_95,72.86,ColabFold-AF2,73,79,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A3G1DLM5,241,Bin3_156_250,86.23,ColabFold-AF2,87,97,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A7H0XIH2,256,Bin4_gt250,75.63,ColabFold-AF2,282,289,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A1W7HFA5,689,Bin4_gt250,79.99,ColabFold-AF2,210,218,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q8JTB2,435,Bin4_gt250,71.17,ColabFold-AF2,87,93,185788,ICTV20084724,vertebrates,Golden ide reovirus,1,1
+A0A8K1I2X1,325,Bin4_gt250,86.48,ColabFold-AF2,86,87,464979,NA,NA,Middle Point orbivirus,1,1
+A0A514D6Y1,84,Bin1_61_95,74.58,ColabFold-AF2,3,5,2584979,NA,NA,Cystoviridae sp,1,1
+A0A2Z4KJN5,73,Bin1_61_95,71.01,ColabFold-AF2,109,111,35333,ICTV19780598,vertebrates,Bovine rotavirus A,1,1
+C3W4Z8,35,Bin0_le60,71.64,ColabFold-AF2,86,88,642950,NA,NA,Rough green snake reovirus,1,1
+E7CF61,109,Bin2_96_155,90.53,ColabFold-AF2,113,117,72132,ICTV19780598,vertebrates,Rotavirus G1,1,1
+A0A513QAZ5,236,Bin3_156_250,88.44,ColabFold-AF2,122,130,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0AAE9KRH0,906,Bin4_gt250,91.71,ColabFold-AF2,21,631,2933673,NA,NA,Bactrocera dorsalis orbivirus isolate Zt,1,1
+A0A509GPG7,152,Bin2_96_155,84.7,ColabFold-AF2,110,114,248910,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 6,1,1
+A0A679EZS8,1060,Bin4_gt250,81.67,ColabFold-AF2,65,80,2692147,NA,NA,Biston robustus cypovirus,1,1
+A0A0B4U208,94,Bin1_61_95,74.79,ColabFold-AF2,240,246,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A894JQG5,52,Bin0_le60,86.85,ColabFold-AF2,46,47,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A7R7HME6,193,Bin3_156_250,88.27,ColabFold-AF2,210,217,94966,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 12,1,1
+A0A0U3USG9,1421,Bin4_gt250,78.09,ColabFold-AF2,87,182,557218,NA,NA,Diaphorina citri reovirus,1,1
+D2DXN1,132,Bin2_96_155,84.06,ColabFold-AF2,119,129,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A6B9V1D6,75,Bin1_61_95,80.29,ColabFold-AF2,452,457,1906931,NA,NA,Human rotavirus,1,1
+D0E7J1,338,Bin4_gt250,84.72,ColabFold-AF2,126,133,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0A1Q2U3D6,68,Bin1_61_95,70.98,ColabFold-AF2,39,41,35334,ICTV19911425,vertebrates,Bovine group B rotavirus,1,1
+A0A6G7NU73,189,Bin3_156_250,79.25,ColabFold-AF2,166,171,10943,ICTV19911426,vertebrates,Human rotavirus C,1,1
+H2D5Q8,87,Bin1_61_95,89.35,ColabFold-AF2,83,85,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A8E4KZZ2,140,Bin2_96_155,90.27,ColabFold-AF2,108,111,197780,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 8,1,1
+Q65737,35,Bin0_le60,89.49,ColabFold-AF2,86,88,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+Q9IVZ1,51,Bin0_le60,72.99,ColabFold-AF2,61,64,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A1L6KW63,119,Bin2_96_155,89.96,ColabFold-AF2,43,46,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A2S0T009,783,Bin4_gt250,81.49,ColabFold-AF2,179,191,28327,NA,NA,Murine rotavirus,1,1
+A0A513QAT5,374,Bin4_gt250,73.29,ColabFold-AF2,149,156,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0AB38Z2E3,187,Bin3_156_250,93.63,ColabFold-AF2,13841,15798,3078406,NA,NA,Jaca reovirus,1,1
+A0A0H4LUQ0,1040,Bin4_gt250,78.54,ColabFold-AF2,68,78,1670669,NA,NA,Lutzomyia reovirus 1,1,1
+S5M009,336,Bin4_gt250,84.29,ColabFold-AF2,99,100,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+E0XHA5,189,Bin3_156_250,78.23,ColabFold-AF2,508,514,861470,ICTV19780598,vertebrates,Rotavirus A Po/CE-M-06-0001/Canada/2006/G4P[6]I5E1,1,1
+S5M5J7,348,Bin4_gt250,83.55,ColabFold-AF2,64,68,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+A0A2H4H7L2,77,Bin1_61_95,74.53,ColabFold-AF2,54,60,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A514D709,77,Bin1_61_95,74.6,ColabFold-AF2,3,14,2584979,NA,NA,Cystoviridae sp,1,1
+Q98630,1019,Bin4_gt250,78.83,ColabFold-AF2,15,57,142804,ICTV19760513,"invertebrates, plants",Rice dwarf virus (isolate Fujian) (RDV),1,1
+H8ZHB8,260,Bin4_gt250,70.85,ColabFold-AF2,85,86,464979,NA,NA,Middle Point orbivirus,1,1
+G9I2T2,677,Bin4_gt250,84.82,ColabFold-AF2,227,234,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A2U8UVH4,110,Bin2_96_155,76.13,ColabFold-AF2,149,153,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A3G1HKC1,850,Bin4_gt250,74.13,ColabFold-AF2,212,225,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A0A7E7R7,410,Bin4_gt250,76.48,ColabFold-AF2,1912,3790,1577776,NA,NA,Dendrolimus punctatus cypovirus 22,1,1
+A0A088FA12,85,Bin1_61_95,83.51,ColabFold-AF2,106,108,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A7D6CAW5,141,Bin2_96_155,86.42,ColabFold-AF2,90,94,248909,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 5,1,1
+D7R6Q2,94,Bin1_61_95,93.46,ColabFold-AF2,16,145,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A3G1RPF4,315,Bin4_gt250,70.55,ColabFold-AF2,87,98,2212774,NA,NA,Ruddy turnstone rotavirus,1,1
+A0A1S6PCU3,584,Bin4_gt250,73.64,ColabFold-AF2,101,102,1963254,NA,NA,Fall chinook aquareovirus,1,1
+A0A8E7F1U0,52,Bin0_le60,70.85,ColabFold-AF2,5,6,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A891ITT9,106,Bin2_96_155,75.34,ColabFold-AF2,104,106,1906931,NA,NA,Human rotavirus,1,1
+A0A0U2UUJ3,216,Bin3_156_250,89.38,ColabFold-AF2,284,291,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+I6UX04,68,Bin1_61_95,86.22,ColabFold-AF2,86,90,1203541,ICTV19982435,vertebrates,Mammalian Orthoreovirus strain Bat/Germany/19/09,1,1
+A0A3G1DLV3,67,Bin1_61_95,83.26,ColabFold-AF2,148,152,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+W8DRG7,946,Bin4_gt250,83.43,ColabFold-AF2,101,108,1428763,NA,NA,Tibet orbivirus,1,1
+A0A5B8JT34,152,Bin2_96_155,70.99,ColabFold-AF2,73,81,2592522,ICTV20143528,vertebrates,Wild duck Rotavirus G-like,1,1
+A0A1Z2YAA9,65,Bin1_61_95,80.22,ColabFold-AF2,134,137,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q30C74,560,Bin4_gt250,81.53,ColabFold-AF2,49,68,352244,NA,NA,Operophtera brumata cypovirus 18,1,1
+H9LI52,168,Bin3_156_250,71.83,ColabFold-AF2,190,195,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A1Q2U733,140,Bin2_96_155,73.07,ColabFold-AF2,51,55,1459003,NA,NA,Pteropine orthoreovirus,1,1
+A0A1C9C4U4,303,Bin4_gt250,87.25,ColabFold-AF2,278,282,1171667,ICTV19982433,vertebrates,Duck reovirus,1,1
+A0A1X9ZE65,246,Bin3_156_250,71.6,ColabFold-AF2,22,30,1986950,NA,NA,Daphnis nerii cypovirus,1,1
+A0A8E7F1V6,46,Bin0_le60,90.4,ColabFold-AF2,29,32,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A0H4LWH3,129,Bin2_96_155,71.31,ColabFold-AF2,20,33,1670670,NA,NA,Lutzomyia reovirus 2,1,1
+A0A513QAE3,180,Bin3_156_250,82.35,ColabFold-AF2,571,582,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+X5CC53,367,Bin4_gt250,88.04,ColabFold-AF2,80,83,3071306,ICTV201907548,vertebrates,tvarminne orthoreovirus,1,1
+A0A2L0VWK2,323,Bin4_gt250,88.83,ColabFold-AF2,81,85,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A146BAD3,678,Bin4_gt250,80.41,ColabFold-AF2,85,90,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A8E4SE65,641,Bin4_gt250,77.08,ColabFold-AF2,359,404,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A1L6KW84,90,Bin1_61_95,75.69,ColabFold-AF2,30,32,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+A0A9W3LR21,586,Bin4_gt250,85.39,ColabFold-AF2,106,107,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+A0A5S9HBH2,113,Bin2_96_155,77.92,ColabFold-AF2,106,109,559180,NA,NA,Stretch Lagoon orbivirus,1,1
+A0A7L5EP22,532,Bin4_gt250,76.61,ColabFold-AF2,85,94,2854225,NA,NA,Phocid orthoreovirus 1,1,1
+A0AB38Z248,258,Bin4_gt250,72.65,ColabFold-AF2,9709,12075,3078418,NA,NA,Xispada reovirus,1,1
+A0A385LMP4,391,Bin4_gt250,74.93,ColabFold-AF2,22,24,1986950,NA,NA,Daphnis nerii cypovirus,1,1
+A0A8E7BWM9,26,Bin0_le60,87.39,ColabFold-AF2,8,9,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A891ZBD7,104,Bin2_96_155,74.8,ColabFold-AF2,86,90,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+Q98WJ8,307,Bin4_gt250,86.0,ColabFold-AF2,222,229,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A514D229,433,Bin4_gt250,92.35,ColabFold-AF2,14,279,2584979,NA,NA,Cystoviridae sp,1,1
+A0A0A7E6I1,1165,Bin4_gt250,77.83,ColabFold-AF2,57,98,1577776,NA,NA,Dendrolimus punctatus cypovirus 22,1,1
+A0A240EUU9,302,Bin4_gt250,83.36,ColabFold-AF2,176,181,197781,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 18,1,1
+A0A514K3D6,455,Bin4_gt250,90.71,ColabFold-AF2,81,85,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+Q1I0U5,485,Bin4_gt250,75.79,ColabFold-AF2,28,54,649596,ICTV20084758,protists,Micromonas pusilla reovirus (isolate Netherlands/2005) (MpRV),1,1
+A0A0E3X4C8,1063,Bin4_gt250,76.93,ColabFold-AF2,84,89,1640277,NA,NA,Grapevine Cabernet Sauvignon reovirus,1,1
+Q80GP5,40,Bin0_le60,78.08,ColabFold-AF2,65,69,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A0C6DUS5,205,Bin3_156_250,76.74,ColabFold-AF2,147,154,33720,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus 1 (EHDV-1),1,1
+A0A0X9QGE5,82,Bin1_61_95,90.13,ColabFold-AF2,135,139,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A514D6E8,313,Bin4_gt250,87.9,ColabFold-AF2,98,208,2584979,NA,NA,Cystoviridae sp,1,1
+D3GCS9,110,Bin2_96_155,87.37,ColabFold-AF2,547,558,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A6M8PTQ0,704,Bin4_gt250,81.94,ColabFold-AF2,84,88,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+E9K8V6,200,Bin3_156_250,76.56,ColabFold-AF2,42,44,10942,ICTV19911425,vertebrates,Rotavirus B (isolate RVB/Human/China/ADRV/1982) (RV-B) (Rotavirus B (isolate adult diarrhea rotavirus)),1,1
+A0A514D4L2,645,Bin4_gt250,92.54,ColabFold-AF2,17,443,2584979,NA,NA,Cystoviridae sp,1,1
+A0A513QAA9,267,Bin4_gt250,75.72,ColabFold-AF2,76,82,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A7U3QES4,799,Bin4_gt250,73.22,ColabFold-AF2,133,290,2789658,ICTV202420218,invertebrates,Callinectes sapidus reovirus 2,1,1
+I6YJY1,944,Bin4_gt250,88.67,ColabFold-AF2,251,258,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A1Z2YAJ2,68,Bin1_61_95,73.38,ColabFold-AF2,100,102,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A1Z2YAN1,119,Bin2_96_155,74.11,ColabFold-AF2,575,581,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A0K0MFN0,42,Bin0_le60,89.54,ColabFold-AF2,87,89,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+F6MF80,292,Bin4_gt250,81.05,ColabFold-AF2,291,298,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A0K0LAU5,198,Bin3_156_250,86.66,ColabFold-AF2,120,130,183405,ICTV20143527,vertebrates,Rotavirus F,1,1
+A0A1L6KW91,219,Bin3_156_250,90.83,ColabFold-AF2,179,187,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0AAU7LM94,429,Bin4_gt250,85.28,ColabFold-AF2,76,81,3138863,NA,NA,Spot-less plunderfish reovirus,1,1
+A0A0H4LY79,324,Bin4_gt250,82.4,ColabFold-AF2,33,36,1670670,NA,NA,Lutzomyia reovirus 2,1,1
+A0A6B9VTL2,59,Bin0_le60,72.38,ColabFold-AF2,387,397,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7D6LHD1,578,Bin4_gt250,74.49,ColabFold-AF2,359,382,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A1Y0DIN1,458,Bin4_gt250,89.64,ColabFold-AF2,212,223,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7H1D339,797,Bin4_gt250,83.38,ColabFold-AF2,37,59,2771483,NA,NA,Thrips tabaci associated reovirus 1,1,1
+A0A513QB06,205,Bin3_156_250,76.29,ColabFold-AF2,54,57,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+B1NLC7,34,Bin0_le60,82.95,ColabFold-AF2,85,88,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A650D7C8,108,Bin2_96_155,71.11,ColabFold-AF2,439,444,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7S5Q5F5,114,Bin2_96_155,77.89,ColabFold-AF2,457,463,31563,ICTV19780598,vertebrates,Avian rotavirus A,1,1
+D4P926,33,Bin0_le60,89.62,ColabFold-AF2,179,181,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A059PJE2,638,Bin4_gt250,85.62,ColabFold-AF2,194,206,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A5B9N8E2,417,Bin4_gt250,84.72,ColabFold-AF2,83,84,2587490,NA,NA,Chinook aquareovirus,1,1
+A0A8E7BWM0,135,Bin2_96_155,72.94,ColabFold-AF2,122,124,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+C8TED0,970,Bin4_gt250,85.0,ColabFold-AF2,128,136,449140,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus (serotype 8 / strain CPR 3961A),1,1
+A0A9E6X7B7,99,Bin2_96_155,82.1,ColabFold-AF2,3,11,2876923,NA,NA,Cystovirus CAP4,1,1
+A0ESE1,164,Bin3_156_250,78.76,ColabFold-AF2,133,136,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A679F146,1293,Bin4_gt250,72.08,ColabFold-AF2,48,104,2692147,NA,NA,Biston robustus cypovirus,1,1
+A0A0D3Q2G5,204,Bin3_156_250,74.38,ColabFold-AF2,223,228,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A386TY42,554,Bin4_gt250,82.93,ColabFold-AF2,108,113,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A7M3VAN2,146,Bin2_96_155,93.19,ColabFold-AF2,85,91,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+D3GE79,122,Bin2_96_155,78.23,ColabFold-AF2,470,475,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q1HNM0,267,Bin4_gt250,76.93,ColabFold-AF2,192,197,45032,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 9,1,1
+A0A220T638,116,Bin2_96_155,90.55,ColabFold-AF2,78,84,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+C4MYF6,228,Bin3_156_250,74.32,ColabFold-AF2,101,108,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0A679F269,242,Bin3_156_250,72.59,ColabFold-AF2,22,30,2692147,NA,NA,Biston robustus cypovirus,1,1
+O72469,353,Bin4_gt250,86.15,ColabFold-AF2,62,65,75888,ICTV19982434,vertebrates,Baboon orthoreovirus,1,1
+Q8JTB5,394,Bin4_gt250,72.79,ColabFold-AF2,54,57,56095,ICTV19951998,vertebrates,Striped bass reovirus,1,1
+A0AAT9JFS2,717,Bin4_gt250,75.13,ColabFold-AF2,78,173,3133508,NA,NA,Macrotermes bellicosus reovirus 1,1,1
+A0A513QAY2,519,Bin4_gt250,79.99,ColabFold-AF2,101,108,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+F6LCA8,52,Bin0_le60,74.36,ColabFold-AF2,162,165,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A385DLC7,613,Bin4_gt250,77.15,ColabFold-AF2,99,107,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+Q0PX46,244,Bin3_156_250,84.54,ColabFold-AF2,663,675,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q6XZJ4,43,Bin0_le60,82.05,ColabFold-AF2,364,374,42567,ICTV19780598,vertebrates,Rotavirus G9,1,1
+H6BDX7,1085,Bin4_gt250,80.51,ColabFold-AF2,68,77,1004049,NA,NA,Spissistilus festinus reovirus,1,1
+B6F0W2,20,Bin0_le60,70.22,ColabFold-AF2,3,4,524890,NA,NA,Ostrich orthoreovirus Ost1,1,1
+A0A218KSY1,671,Bin4_gt250,85.3,ColabFold-AF2,172,185,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A291PZY5,174,Bin3_156_250,72.48,ColabFold-AF2,136,141,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q80PA3,234,Bin3_156_250,86.2,ColabFold-AF2,233,240,35328,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 2,1,1
+A0A1Q2U3C1,188,Bin3_156_250,70.82,ColabFold-AF2,71,76,35334,ICTV19911425,vertebrates,Bovine group B rotavirus,1,1
+A0A345B117,38,Bin0_le60,91.09,ColabFold-AF2,57,60,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A513QAJ9,240,Bin3_156_250,87.21,ColabFold-AF2,177,184,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A6G5YPG7,126,Bin2_96_155,80.7,ColabFold-AF2,73,118,2584979,NA,NA,Cystoviridae sp,1,1
+A0A9E8MIG0,564,Bin4_gt250,84.99,ColabFold-AF2,141,290,2998222,NA,NA,Guangdong tick orbivirus,1,1
+A0AAX2ZEA6,333,Bin4_gt250,75.24,ColabFold-AF2,116,163,2876924,NA,NA,Cystovirus CAP5,1,1
+A0A3G1DLT9,900,Bin4_gt250,81.08,ColabFold-AF2,163,171,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A1D6XW67,684,Bin4_gt250,87.96,ColabFold-AF2,227,234,94966,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 12,1,1
+T1SQN1,231,Bin3_156_250,79.3,ColabFold-AF2,102,107,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+D7R9U2,189,Bin3_156_250,70.79,ColabFold-AF2,13,43,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+M4QC67,188,Bin3_156_250,73.87,ColabFold-AF2,87,91,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+E2E3K5,135,Bin2_96_155,87.99,ColabFold-AF2,1085,1130,411854,NA,NA,Homalodisca vitripennis reovirus,1,1
+A0A3G1DLR6,58,Bin0_le60,70.56,ColabFold-AF2,100,102,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0AAE9SMF2,1090,Bin4_gt250,75.23,ColabFold-AF2,64,66,180166,ICTV19790764,invertebrates,Antheraea assamensis cypovirus 4,1,1
+M1H209,161,Bin3_156_250,83.22,ColabFold-AF2,122,126,912116,NA,NA,Orbivirus JKT-8132,1,1
+A0A7D4XM92,417,Bin4_gt250,89.37,ColabFold-AF2,98,102,94967,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 4,1,1
+I1ST09,101,Bin2_96_155,89.92,ColabFold-AF2,461,466,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+D7R9N2,233,Bin3_156_250,80.26,ColabFold-AF2,66,344,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A2Z5FIQ8,229,Bin3_156_250,70.06,ColabFold-AF2,3,4,2268421,NA,NA,Pangasius aquareovirus,1,1
+C0M046,162,Bin3_156_250,88.79,ColabFold-AF2,263,265,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+H9XH54,1294,Bin4_gt250,85.33,ColabFold-AF2,104,106,1164802,NA,NA,Reovirus GCRV104,1,1
+A0A0E4AVZ0,141,Bin2_96_155,71.65,ColabFold-AF2,4,5,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+Q85597,43,Bin0_le60,70.91,ColabFold-AF2,3,4,10886,ICTV19982435,vertebrates,Reovirus type 3 (strain Dearing) (T3D) (Mammalian orthoreovirus 3),1,1
+Q2XNP6,83,Bin1_61_95,79.05,ColabFold-AF2,9,37,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A8BIT8,32,Bin0_le60,75.63,ColabFold-AF2,92,93,33720,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus 1 (EHDV-1),1,1
+A0A0S0DSK3,132,Bin2_96_155,91.36,ColabFold-AF2,89,93,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+S5YEU2,40,Bin0_le60,70.58,ColabFold-AF2,16,17,226613,ICTV20041996,vertebrates,Reptilian orthoreovirus,1,1
+A0A6G5YPD9,59,Bin0_le60,77.14,ColabFold-AF2,3,6,2584979,NA,NA,Cystoviridae sp,1,1
+A0A7M3VAI1,137,Bin2_96_155,71.94,ColabFold-AF2,119,122,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A4D6BRS1,1295,Bin4_gt250,88.67,ColabFold-AF2,104,105,1577805,NA,NA,Atlantic halibut reovirus,1,1
+H6U256,252,Bin4_gt250,85.77,ColabFold-AF2,210,217,197780,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 8,1,1
+A0A896WDQ5,89,Bin1_61_95,74.98,ColabFold-AF2,105,107,1340801,NA,NA,Bat rotavirus,1,1
+A0A513QA64,211,Bin3_156_250,76.37,ColabFold-AF2,172,178,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A8E4WNL5,1046,Bin4_gt250,71.99,ColabFold-AF2,338,393,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A8RWI0,64,Bin1_61_95,81.86,ColabFold-AF2,363,367,215680,ICTV19780598,vertebrates,Rotavirus G12,1,1
+Q1HM09,31,Bin0_le60,91.94,ColabFold-AF2,398,402,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A6G5YNZ4,69,Bin1_61_95,83.41,ColabFold-AF2,325,572,2584979,NA,NA,Cystoviridae sp,1,1
+A0A0B5A0D2,148,Bin2_96_155,71.79,ColabFold-AF2,122,125,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0AAX3DCC2,222,Bin3_156_250,70.61,ColabFold-AF2,163,166,2985555,NA,NA,Mono Lake orbivirus,1,1
+H6V5B7,1233,Bin4_gt250,85.6,ColabFold-AF2,90,218,1141931,NA,NA,Acinopterus angulatus reovirus,1,1
+A0A7T4S085,230,Bin3_156_250,77.94,ColabFold-AF2,213,219,2798292,ICTV20143528,vertebrates,Pacific black duck rotavirus G,1,1
+A0A6G5YM76,55,Bin0_le60,87.76,ColabFold-AF2,4,26,2584979,NA,NA,Cystoviridae sp,1,1
+A0A514D6A5,100,Bin2_96_155,78.12,ColabFold-AF2,5,9,2584979,NA,NA,Cystoviridae sp,1,1
+A0AAU7E235,1197,Bin4_gt250,79.54,ColabFold-AF2,55,439,3141894,NA,NA,Mops bat reovirus,1,1
+A0A513QAE2,208,Bin3_156_250,80.3,ColabFold-AF2,76,82,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+M1G0F1,20,Bin0_le60,88.78,ColabFold-AF2,8,9,10943,ICTV19911426,vertebrates,Human rotavirus C,1,1
+A0A6G5YMP6,86,Bin1_61_95,74.95,ColabFold-AF2,4,8,2584979,NA,NA,Cystoviridae sp,1,1
+Q85447,353,Bin4_gt250,74.01,ColabFold-AF2,13,18,142803,ICTV19760513,"invertebrates, plants",Rice dwarf virus (isolate Akita) (RDV),1,1
+A0A6B9R179,60,Bin0_le60,70.02,ColabFold-AF2,74,78,538120,ICTV19982435,vertebrates,Mammalian orthoreovirus 1,1,1
+A0A8E7BZL8,30,Bin0_le60,92.71,ColabFold-AF2,66,70,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+U3PLN6,300,Bin4_gt250,70.53,ColabFold-AF2,90,95,1388882,NA,NA,Cangyuan orthoreovirus,1,1
+Q1I0U1,193,Bin3_156_250,79.08,ColabFold-AF2,285,1344,649596,ICTV20084758,protists,Micromonas pusilla reovirus (isolate Netherlands/2005) (MpRV),1,1
+R4I376,249,Bin3_156_250,78.49,ColabFold-AF2,116,118,1169008,ICTV19911425,vertebrates,Rotavirus B Ind/Hu/MP/K,1,1
+A0A7R7D3V7,255,Bin4_gt250,80.23,ColabFold-AF2,227,234,35331,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 15,1,1
+A0A346FQZ2,219,Bin3_156_250,79.22,ColabFold-AF2,62,67,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A290YLI2,338,Bin4_gt250,83.22,ColabFold-AF2,217,224,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+A0A513PX67,96,Bin2_96_155,76.74,ColabFold-AF2,11,12,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+W8JYA6,331,Bin4_gt250,76.34,ColabFold-AF2,58,326,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A3G1DLK1,94,Bin1_61_95,77.79,ColabFold-AF2,100,102,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+Q8JQ43,67,Bin1_61_95,86.16,ColabFold-AF2,338,341,199303,ICTV19780598,vertebrates,Rotavirus GB-501,1,1
+E9M0F2,185,Bin3_156_250,88.88,ColabFold-AF2,33,39,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+A0A3G1DLL0,144,Bin2_96_155,83.09,ColabFold-AF2,44,48,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+U3PHV0,342,Bin4_gt250,73.87,ColabFold-AF2,91,96,1388882,NA,NA,Cangyuan orthoreovirus,1,1
+A0A6C0MCY0,490,Bin4_gt250,73.84,ColabFold-AF2,344,352,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A7L9VVR2,261,Bin4_gt250,77.27,ColabFold-AF2,110,113,2776788,NA,NA,Noctule bat orbivirus,1,1
+Q91IE7,550,Bin4_gt250,70.38,ColabFold-AF2,53,69,165429,ICTV19962064,invertebrates,Lymantria dispar cypovirus 14,1,1
+A0A513QA97,265,Bin4_gt250,76.57,ColabFold-AF2,81,89,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A3G1U0P0,144,Bin2_96_155,76.4,ColabFold-AF2,62,65,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+M4VNB2,264,Bin4_gt250,78.31,ColabFold-AF2,721,734,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A6M4BZE5,263,Bin4_gt250,75.73,ColabFold-AF2,120,122,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A0U3DUV0,185,Bin3_156_250,77.74,ColabFold-AF2,484,490,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+C0M039,116,Bin2_96_155,93.55,ColabFold-AF2,250,252,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A2U9EY74,221,Bin3_156_250,80.58,ColabFold-AF2,193,199,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A6G5YMG8,268,Bin4_gt250,74.6,ColabFold-AF2,7992,10747,2584979,NA,NA,Cystoviridae sp,1,1
+A0A1S6PCZ8,958,Bin4_gt250,92.21,ColabFold-AF2,28,769,1963252,NA,NA,Morris orbivirus,1,1
+B7XD30,130,Bin2_96_155,79.98,ColabFold-AF2,204,211,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+Q6U897,144,Bin2_96_155,72.77,ColabFold-AF2,89,92,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+Q86354,329,Bin4_gt250,75.38,ColabFold-AF2,713,726,195700,ICTV19780598,vertebrates,Avian rotavirus PO-13,1,1
+A0A2S0T000,454,Bin4_gt250,83.16,ColabFold-AF2,212,223,28327,NA,NA,Murine rotavirus,1,1
+A0A2U9I6B5,49,Bin0_le60,89.18,ColabFold-AF2,48,55,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+A0A8F8ANS2,188,Bin3_156_250,77.94,ColabFold-AF2,166,173,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A2L0V1X7,279,Bin4_gt250,77.97,ColabFold-AF2,103,107,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+A0AAU7LKF4,295,Bin4_gt250,76.45,ColabFold-AF2,45,178,3138861,NA,NA,Muraenolepis reovirus,1,1
+A0A0H4LWG3,206,Bin3_156_250,89.04,ColabFold-AF2,59,64,1670675,NA,NA,Drosophila reovirus,1,1
+A0A2Z5W3P2,150,Bin2_96_155,72.13,ColabFold-AF2,149,153,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A7T4S064,313,Bin4_gt250,89.92,ColabFold-AF2,76,78,2798289,NA,NA,Pacific black duck orthoreovirus,1,1
+A0A7G1HJB3,266,Bin4_gt250,75.35,ColabFold-AF2,27,29,2747484,NA,NA,Hirame aquareovirus,1,1
+B5M9G8,39,Bin0_le60,84.32,ColabFold-AF2,348,352,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q307Q3,81,Bin1_61_95,85.8,ColabFold-AF2,150,155,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+B5M9H4,39,Bin0_le60,92.16,ColabFold-AF2,289,291,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A6G9KDW5,94,Bin1_61_95,87.96,ColabFold-AF2,465,469,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A6G5YP49,60,Bin0_le60,88.28,ColabFold-AF2,73,90,2584979,NA,NA,Cystoviridae sp,1,1
+E9KPC6,147,Bin2_96_155,84.63,ColabFold-AF2,475,481,980174,ICTV19780598,vertebrates,Rotavirus A Hu/R2775/FRA/2007,1,1
+A0A7R7A6X9,134,Bin2_96_155,75.05,ColabFold-AF2,253,259,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A7M3VAG9,164,Bin3_156_250,84.33,ColabFold-AF2,81,86,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7H1D336,1330,Bin4_gt250,71.86,ColabFold-AF2,71,164,2771483,NA,NA,Thrips tabaci associated reovirus 1,1,1
+A0A8E7F1U8,19,Bin0_le60,89.62,ColabFold-AF2,2,3,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A2P1GNC5,1298,Bin4_gt250,78.57,ColabFold-AF2,95,101,2116486,NA,NA,Nanhai ghost shark reovirus,1,1
+A0A191TB01,195,Bin3_156_250,78.96,ColabFold-AF2,139,269,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+W6EKD3,1067,Bin4_gt250,78.34,ColabFold-AF2,59,67,1382295,ICTV19790769,invertebrates,Inachis io cypovirus 2,1,1
+A0A0H4DC20,187,Bin3_156_250,74.99,ColabFold-AF2,69,73,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7R7D421,65,Bin1_61_95,91.28,ColabFold-AF2,149,153,248909,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 5,1,1
+A0A2S1FUF9,477,Bin4_gt250,70.85,ColabFold-AF2,56,60,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A9W3PU90,760,Bin4_gt250,73.26,ColabFold-AF2,54,57,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+A0A8K1JYT3,1251,Bin4_gt250,86.5,ColabFold-AF2,89,203,2880678,NA,NA,Taro reovirus 1,1,1
+A0A291EVP4,121,Bin2_96_155,70.08,ColabFold-AF2,464,468,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+O39728,82,Bin1_61_95,75.43,ColabFold-AF2,371,376,73036,ICTV19780598,vertebrates,Rotavirus G3,1,1
+W5R5F5,119,Bin2_96_155,81.18,ColabFold-AF2,61,67,1340801,NA,NA,Bat rotavirus,1,1
+A0A346BLI2,350,Bin4_gt250,74.39,ColabFold-AF2,161,166,183405,ICTV20143527,vertebrates,Rotavirus F,1,1
+A0A513QB46,157,Bin3_156_250,90.16,ColabFold-AF2,50,52,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A223PIL3,316,Bin4_gt250,74.76,ColabFold-AF2,29,131,2026603,NA,NA,Anopheles annulipes orbivirus,1,1
+A0A514DCG3,294,Bin4_gt250,88.42,ColabFold-AF2,79,468,2584979,NA,NA,Cystoviridae sp,1,1
+Q45UF6,395,Bin4_gt250,86.0,ColabFold-AF2,1854,1976,335103,ICTV20143529,vertebrates,Rotavirus X (strain RVX/Human/China/NADRV-J19/1997/GXP[X]) (RV ADRV-N) (Rotavirus (isolate novel adult diarrhea rotavirus-J19)),1,1
+A0A7T7DMA9,398,Bin4_gt250,84.62,ColabFold-AF2,84,87,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A6G9KH23,1149,Bin4_gt250,76.57,ColabFold-AF2,48,92,2720485,NA,NA,Erinnyis ello cypovirus 2,1,1
+A0A3G1DLP4,169,Bin3_156_250,87.51,ColabFold-AF2,216,220,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A650D7A8,237,Bin3_156_250,79.28,ColabFold-AF2,164,171,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A3G1RPE2,169,Bin3_156_250,80.5,ColabFold-AF2,192,198,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+Q809C9,36,Bin0_le60,78.23,ColabFold-AF2,361,365,72132,ICTV19780598,vertebrates,Rotavirus G1,1,1
+A0A513QAK5,1127,Bin4_gt250,85.58,ColabFold-AF2,180,189,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A513QAM0,228,Bin3_156_250,78.79,ColabFold-AF2,160,163,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A513QB79,228,Bin3_156_250,78.23,ColabFold-AF2,100,102,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+Q91IE4,317,Bin4_gt250,73.62,ColabFold-AF2,17,25,165429,ICTV19962064,invertebrates,Lymantria dispar cypovirus 14,1,1
+A0A894JLC0,190,Bin3_156_250,86.3,ColabFold-AF2,269,273,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A2Z5FK03,523,Bin4_gt250,80.53,ColabFold-AF2,99,101,2268421,NA,NA,Pangasius aquareovirus,1,1
+D7R6P9,32,Bin0_le60,77.22,ColabFold-AF2,4,6,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+U3PJS2,308,Bin4_gt250,85.61,ColabFold-AF2,99,100,1388882,NA,NA,Cangyuan orthoreovirus,1,1
+A0A3G1DLN8,274,Bin4_gt250,79.79,ColabFold-AF2,78,84,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A3G1U0Q0,96,Bin2_96_155,75.81,ColabFold-AF2,7,9,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+Q30C69,1201,Bin4_gt250,86.05,ColabFold-AF2,86,209,352246,NA,NA,Operophtera brumata cypovirus 19,1,1
+A0A0A7DK28,146,Bin2_96_155,87.33,ColabFold-AF2,49,56,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0AAU7E2P5,801,Bin4_gt250,83.52,ColabFold-AF2,165,172,3141910,NA,NA,Triaenops bat reovirus,1,1
+A0A810XL61,164,Bin3_156_250,71.89,ColabFold-AF2,96,101,238102,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus 7,1,1
+A0A7T7IMQ7,340,Bin4_gt250,73.77,ColabFold-AF2,111,116,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A6G5YMU5,870,Bin4_gt250,88.87,ColabFold-AF2,1571,3298,2584979,NA,NA,Cystoviridae sp,1,1
+A0A513QB55,359,Bin4_gt250,74.88,ColabFold-AF2,140,144,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+H2D5Q9,110,Bin2_96_155,84.05,ColabFold-AF2,110,112,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A385LMP0,1070,Bin4_gt250,82.28,ColabFold-AF2,78,93,1986950,NA,NA,Daphnis nerii cypovirus,1,1
+A0A3G1RPF5,311,Bin4_gt250,81.35,ColabFold-AF2,87,95,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+Q9QRY7,141,Bin2_96_155,73.04,ColabFold-AF2,96,99,73034,ICTV19780598,vertebrates,Rotavirus G2,1,1
+D7EYG4,146,Bin2_96_155,87.64,ColabFold-AF2,61,62,465447,ICTV20084724,vertebrates,American grass carp reovirus (AGCRV),1,1
+Q9E7C5,347,Bin4_gt250,73.63,ColabFold-AF2,75,84,106330,ICTV19911425,vertebrates,Human rotavirus B strain CAL,1,1
+A0A6G5YMR5,106,Bin2_96_155,77.9,ColabFold-AF2,47,67,2584979,NA,NA,Cystoviridae sp,1,1
+A0A6G5YMN6,84,Bin1_61_95,97.19,ColabFold-AF2,6354,8329,2584979,NA,NA,Cystoviridae sp,1,1
+A0A513QB21,175,Bin3_156_250,82.72,ColabFold-AF2,310,316,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A6G5YP39,84,Bin1_61_95,92.49,ColabFold-AF2,101,149,2584979,NA,NA,Cystoviridae sp,1,1
+A0A513QAZ3,192,Bin3_156_250,85.89,ColabFold-AF2,56,61,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+Q85437,801,Bin4_gt250,85.54,ColabFold-AF2,21,45,142804,ICTV19760513,"invertebrates, plants",Rice dwarf virus (isolate Fujian) (RDV),1,1
+A0A075IZN0,140,Bin2_96_155,79.86,ColabFold-AF2,652,662,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A0B6VK21,146,Bin2_96_155,74.92,ColabFold-AF2,51,58,3070176,ICTV201907548,vertebrates,Pycnonotidae orthoreovirus,1,1
+A0A3G1RPE8,149,Bin2_96_155,82.61,ColabFold-AF2,44,45,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+A0A888VAN2,387,Bin4_gt250,72.81,ColabFold-AF2,75,78,2806431,NA,NA,Veiled chameleon orthoreovirus,1,1
+I3WTX3,258,Bin4_gt250,70.96,ColabFold-AF2,82,83,128987,ICTV19901116,vertebrates,Grass carp reovirus,1,1
+A0A650D7M0,194,Bin3_156_250,80.13,ColabFold-AF2,172,177,2682576,ICTV202420630,vertebrates,Rotavirus L,1,1
+A0A7D5B8M9,280,Bin4_gt250,84.68,ColabFold-AF2,112,114,94967,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 4,1,1
+A0AAX2ZCG2,152,Bin2_96_155,85.22,ColabFold-AF2,5,17,2876924,NA,NA,Cystovirus CAP5,1,1
+Q5XQ35,134,Bin2_96_155,89.54,ColabFold-AF2,88,92,35328,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 2,1,1
+A0A385ZA97,104,Bin2_96_155,86.81,ColabFold-AF2,119,127,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+H2EUS5,163,Bin3_156_250,80.49,ColabFold-AF2,105,247,238101,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus 6,1,1
+A0A7H1D335,1445,Bin4_gt250,75.21,ColabFold-AF2,66,118,2771483,NA,NA,Thrips tabaci associated reovirus 1,1,1
+A0A8E7EZW9,21,Bin0_le60,87.26,ColabFold-AF2,17,18,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A9E6XCC9,646,Bin4_gt250,90.07,ColabFold-AF2,20,459,2876922,NA,NA,Cystovirus CAP3,1,1
+A0A2I4PG81,158,Bin3_156_250,73.2,ColabFold-AF2,665,676,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+A0A513QA87,159,Bin3_156_250,83.28,ColabFold-AF2,100,101,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A223PIL6,133,Bin2_96_155,81.54,ColabFold-AF2,144,254,2026603,NA,NA,Anopheles annulipes orbivirus,1,1
+A0A240EUU8,133,Bin2_96_155,83.93,ColabFold-AF2,88,93,248912,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 14,1,1
+A0A7T1TEL9,268,Bin4_gt250,91.21,ColabFold-AF2,136,180,559180,NA,NA,Stretch Lagoon orbivirus,1,1
+B6F0W3,44,Bin0_le60,74.07,ColabFold-AF2,12,14,524890,NA,NA,Ostrich orthoreovirus Ost1,1,1
+A0A513QAA0,134,Bin2_96_155,86.03,ColabFold-AF2,72,77,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A0G2Y748,147,Bin2_96_155,75.5,ColabFold-AF2,157,161,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A513QA73,124,Bin2_96_155,70.69,ColabFold-AF2,71,74,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A023UJ04,78,Bin1_61_95,84.69,ColabFold-AF2,109,111,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q53AQ7,467,Bin4_gt250,76.09,ColabFold-AF2,674,686,290543,ICTV19780598,vertebrates,Human rotavirus A RMC437,1,1
+A0A8E7C0A1,37,Bin0_le60,75.26,ColabFold-AF2,29,30,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A2H4WNE8,545,Bin4_gt250,81.9,ColabFold-AF2,89,194,2058092,NA,NA,Red currant associated reovirus,1,1
+H7CHM0,223,Bin3_156_250,78.43,ColabFold-AF2,510,517,1159001,ICTV19780598,vertebrates,Rotavirus A RVA/Pig-wt/JPN/pig8-31d/2002/G9P[6],1,1
+A0A1L6BXK8,73,Bin1_61_95,82.93,ColabFold-AF2,3,4,1929964,ICTV201907663,vertebrates,Rotavirus J,1,1
+A0A514D4K4,199,Bin3_156_250,77.54,ColabFold-AF2,751,2511,2584979,NA,NA,Cystoviridae sp,1,1
+A0A4V1F5K6,568,Bin4_gt250,82.62,ColabFold-AF2,81,85,2580115,NA,NA,CHeRI orbivirus 3-3,1,1
+A0A1Y0DIP5,263,Bin4_gt250,77.43,ColabFold-AF2,175,183,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+D7R6Q4,21,Bin0_le60,71.94,ColabFold-AF2,3,5,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+B5TQW1,151,Bin2_96_155,82.44,ColabFold-AF2,116,118,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+Q8QV38,83,Bin1_61_95,88.84,ColabFold-AF2,244,248,177312,ICTV19982433,vertebrates,Avian reovirus GEL02 96U,1,1
+Q155V5,357,Bin4_gt250,84.62,ColabFold-AF2,189,194,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+V9XYS0,85,Bin1_61_95,90.13,ColabFold-AF2,499,509,35333,ICTV19780598,vertebrates,Bovine rotavirus A,1,1
+V9Y1F6,85,Bin1_61_95,70.34,ColabFold-AF2,543,553,35333,ICTV19780598,vertebrates,Bovine rotavirus A,1,1
+Q2XNS0,137,Bin2_96_155,76.68,ColabFold-AF2,24,99,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A3G1HJS4,761,Bin4_gt250,87.44,ColabFold-AF2,669,673,2170064,ICTV20175927,invertebrates,Mahlapitsi orthoreovirus,1,1
+A0A0H4M9A8,361,Bin4_gt250,71.78,ColabFold-AF2,13384,15345,1670670,NA,NA,Lutzomyia reovirus 2,1,1
+A0A346M2Y6,462,Bin4_gt250,80.66,ColabFold-AF2,90,94,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A6G5YME4,383,Bin4_gt250,88.15,ColabFold-AF2,4083,6537,2584979,NA,NA,Cystoviridae sp,1,1
+Q9E8P4,402,Bin4_gt250,88.27,ColabFold-AF2,2900,4677,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A6G5YMH7,359,Bin4_gt250,87.87,ColabFold-AF2,4,90,2584979,NA,NA,Cystoviridae sp,1,1
+A0A891IU71,58,Bin0_le60,78.67,ColabFold-AF2,98,100,1906931,NA,NA,Human rotavirus,1,1
+A0A3Q8VPI4,107,Bin2_96_155,70.92,ColabFold-AF2,3,4,128987,ICTV19901116,vertebrates,Grass carp reovirus,1,1
+A0A220QLZ4,123,Bin2_96_155,71.31,ColabFold-AF2,180,185,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q307Q2,84,Bin1_61_95,87.76,ColabFold-AF2,127,132,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+D0E7K2,113,Bin2_96_155,84.77,ColabFold-AF2,98,102,40054,ICTV19740122,"invertebrates, vertebrates",Epizootic hemorrhagic disease virus,1,1
+V9XVK8,418,Bin4_gt250,83.18,ColabFold-AF2,84,87,128987,ICTV19901116,vertebrates,Grass carp reovirus,1,1
+A0A513QB35,127,Bin2_96_155,74.93,ColabFold-AF2,31,34,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A7D5XXH7,233,Bin3_156_250,72.88,ColabFold-AF2,114,119,94966,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 12,1,1
+A0A513QB50,127,Bin2_96_155,76.64,ColabFold-AF2,70,72,1420855,ICTV20143529,vertebrates,Porcine rotavirus H,1,1
+A0A2L0V1X6,189,Bin3_156_250,83.72,ColabFold-AF2,210,217,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A514K3H6,222,Bin3_156_250,78.36,ColabFold-AF2,59,62,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+Q0QF51,202,Bin3_156_250,85.97,ColabFold-AF2,261,267,374507,ICTV19780598,vertebrates,Human rotavirus G9 isolate F45,1,1
+A0A5H2P337,178,Bin3_156_250,78.06,ColabFold-AF2,552,564,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A9E6XE65,236,Bin3_156_250,82.87,ColabFold-AF2,78,446,2876923,NA,NA,Cystovirus CAP4,1,1
+D7R9T6,147,Bin2_96_155,90.51,ColabFold-AF2,55,151,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A0G2YN65,218,Bin3_156_250,86.69,ColabFold-AF2,194,201,94967,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 4,1,1
+B2BNF0,231,Bin3_156_250,77.98,ColabFold-AF2,23,24,648234,ICTV20084724,vertebrates,Aquareovirus G (isolate American grass carp/USA/PB01-155/-) (AQRV-G),1,1
+L7NXZ8,156,Bin3_156_250,75.98,ColabFold-AF2,175,179,35328,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 2,1,1
+Q1HM11,114,Bin2_96_155,91.44,ColabFold-AF2,474,478,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A513QAS4,610,Bin4_gt250,79.65,ColabFold-AF2,163,174,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A1L6KW82,101,Bin2_96_155,83.78,ColabFold-AF2,123,125,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+A0A6G5YPB1,92,Bin1_61_95,74.52,ColabFold-AF2,42,63,2584979,NA,NA,Cystoviridae sp,1,1
+A0A290YLH5,500,Bin4_gt250,85.88,ColabFold-AF2,208,215,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+Q30C84,1207,Bin4_gt250,75.7,ColabFold-AF2,19,159,352248,NA,NA,Operophtera brumata reovirus,1,1
+A0A2Z4EVT0,102,Bin2_96_155,73.88,ColabFold-AF2,93,95,2169484,ICTV20143529,vertebrates,Bat rotavirus H,1,1
+C3U240,96,Bin2_96_155,74.66,ColabFold-AF2,78,81,71031,ICTV19780598,vertebrates,Rotavirus G8,1,1
+C5E7M4,141,Bin2_96_155,83.42,ColabFold-AF2,174,178,35334,ICTV19911425,vertebrates,Bovine group B rotavirus,1,1
+E9KPE0,102,Bin2_96_155,74.15,ColabFold-AF2,135,139,980174,ICTV19780598,vertebrates,Rotavirus A Hu/R2775/FRA/2007,1,1
+A0A1X9RVF4,41,Bin0_le60,85.92,ColabFold-AF2,383,384,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A2L0V1W3,162,Bin3_156_250,85.0,ColabFold-AF2,112,114,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+W6EMH4,274,Bin4_gt250,77.2,ColabFold-AF2,84,166,1382295,ICTV19790769,invertebrates,Inachis io cypovirus 2,1,1
+A0A514D722,81,Bin1_61_95,76.28,ColabFold-AF2,5,7,2584979,NA,NA,Cystoviridae sp,1,1
+A0A0C4FSR6,252,Bin4_gt250,86.86,ColabFold-AF2,185,190,45029,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 16,1,1
+A0A0U1ZZ72,107,Bin2_96_155,73.13,ColabFold-AF2,126,127,1340801,NA,NA,Bat rotavirus,1,1
+A0A0U1XJS4,472,Bin4_gt250,76.81,ColabFold-AF2,94,99,1564919,NA,NA,Jiangxi12-B14 orthoreovirus,1,1
+A0A1N7T8W1,310,Bin4_gt250,85.95,ColabFold-AF2,292,298,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A3G1U0P7,349,Bin4_gt250,75.4,ColabFold-AF2,56,57,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+Q85658,19,Bin0_le60,77.73,ColabFold-AF2,2,4,10885,ICTV19982435,vertebrates,Reovirus type 2 (strain D5/Jones) (T2J) (Mammalian orthoreovirus 2),1,1
+A0A7R7D427,440,Bin4_gt250,85.35,ColabFold-AF2,213,220,248909,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 5,1,1
+Q85671,19,Bin0_le60,72.95,ColabFold-AF2,7,8,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+A0A513QAP5,214,Bin3_156_250,88.35,ColabFold-AF2,72,78,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A3E173,131,Bin2_96_155,70.58,ColabFold-AF2,51,57,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A8E4PDP7,240,Bin3_156_250,84.34,ColabFold-AF2,77,81,197780,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 8,1,1
+A0A1B1ZGF4,234,Bin3_156_250,72.73,ColabFold-AF2,199,206,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+C9DIM1,238,Bin3_156_250,78.47,ColabFold-AF2,599,608,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A0K1L9R2,245,Bin3_156_250,89.55,ColabFold-AF2,76,80,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+A0A7T4V7G9,165,Bin3_156_250,77.67,ColabFold-AF2,88,92,2798289,NA,NA,Pacific black duck orthoreovirus,1,1
+A0A455K5L4,59,Bin0_le60,72.64,ColabFold-AF2,27,28,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A1Y0DIK1,457,Bin4_gt250,75.97,ColabFold-AF2,173,180,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A513QB10,147,Bin2_96_155,71.08,ColabFold-AF2,68,73,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A0K0LAT1,364,Bin4_gt250,85.35,ColabFold-AF2,228,237,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+Q1I0V0,1371,Bin4_gt250,84.95,ColabFold-AF2,18,35,649596,ICTV20084758,protists,Micromonas pusilla reovirus (isolate Netherlands/2005) (MpRV),1,1
+Q86197,279,Bin4_gt250,85.0,ColabFold-AF2,56,62,10942,ICTV19911425,vertebrates,Rotavirus B (isolate RVB/Human/China/ADRV/1982) (RV-B) (Rotavirus B (isolate adult diarrhea rotavirus)),1,1
+A0A3G1DM47,238,Bin3_156_250,83.36,ColabFold-AF2,72,77,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A8E7F1U9,45,Bin0_le60,71.97,ColabFold-AF2,46,48,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A8G1DRE5,240,Bin3_156_250,77.74,ColabFold-AF2,88,142,1640277,NA,NA,Grapevine Cabernet Sauvignon reovirus,1,1
+L7NSQ0,162,Bin3_156_250,74.49,ColabFold-AF2,176,181,10906,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 10 (BTV 10),1,1
+A0A7R7DYI5,180,Bin3_156_250,92.83,ColabFold-AF2,124,132,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q85622,14,Bin0_le60,76.48,ColabFold-AF2,2,3,10886,ICTV19982435,vertebrates,Reovirus type 3 (strain Dearing) (T3D) (Mammalian orthoreovirus 3),1,1
+Q85718,14,Bin0_le60,76.88,ColabFold-AF2,2,3,10884,ICTV19982435,vertebrates,Reovirus type 1 (strain Lang) (T1L) (Mammalian orthoreovirus 1),1,1
+E7CF50,100,Bin2_96_155,80.98,ColabFold-AF2,157,163,263595,ICTV19780598,vertebrates,Rotavirus G10,1,1
+A0A0S0VAV8,177,Bin3_156_250,92.4,ColabFold-AF2,501,507,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A385JBD6,337,Bin4_gt250,79.99,ColabFold-AF2,58,62,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+S5ZYE2,121,Bin2_96_155,75.06,ColabFold-AF2,118,121,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q0ZBN0,32,Bin0_le60,81.97,ColabFold-AF2,388,390,370529,ICTV19780598,vertebrates,Human rotavirus P[8],1,1
+A0A650D7B0,157,Bin3_156_250,72.27,ColabFold-AF2,288,294,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A6B9HAM0,299,Bin4_gt250,83.37,ColabFold-AF2,53,55,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+U3PJ01,120,Bin2_96_155,80.33,ColabFold-AF2,47,48,1388882,NA,NA,Cangyuan orthoreovirus,1,1
+Q91ML0,83,Bin1_61_95,80.85,ColabFold-AF2,50,54,165101,ICTV19982435,vertebrates,Reovirus sp. RVA,1,1
+A0A6G5YP32,77,Bin1_61_95,92.38,ColabFold-AF2,5842,7500,2584979,NA,NA,Cystoviridae sp,1,1
+A0A0S0E5U8,146,Bin2_96_155,74.86,ColabFold-AF2,145,280,1717206,NA,NA,Orbivirus PREDICT_Orbi-6,1,1
+A0A513QAB4,213,Bin3_156_250,74.46,ColabFold-AF2,70,74,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0AAU7LKF9,365,Bin4_gt250,80.1,ColabFold-AF2,99,100,3138863,NA,NA,Spot-less plunderfish reovirus,1,1
+A0A385LMN9,537,Bin4_gt250,78.58,ColabFold-AF2,48,67,1986950,NA,NA,Daphnis nerii cypovirus,1,1
+Q1HM10,56,Bin0_le60,77.63,ColabFold-AF2,417,421,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A7R6VPG9,384,Bin4_gt250,83.79,ColabFold-AF2,651,662,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A894JLB1,116,Bin2_96_155,91.75,ColabFold-AF2,229,231,38170,ICTV19982433,vertebrates,Avian orthoreovirus,1,1
+A0A9W3PUF3,420,Bin4_gt250,73.33,ColabFold-AF2,95,98,77153,ICTV19982433,vertebrates,Muscovy duck reovirus,1,1
+A0A513QA94,248,Bin3_156_250,82.49,ColabFold-AF2,160,169,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+Q7TDB5,1238,Bin4_gt250,75.09,ColabFold-AF2,26,93,230407,ICTV20041970,fungi,Cryphonectria parasitica mycoreovirus 1 (strain 9B21) (CpMYRV-1),1,1
+A0AAE9CSY7,401,Bin4_gt250,70.39,ColabFold-AF2,86,93,2895619,NA,NA,Wanken orbivirus,1,1
+A0A0A7DZB1,437,Bin4_gt250,80.83,ColabFold-AF2,166,179,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q67G25,254,Bin4_gt250,70.53,ColabFold-AF2,22,25,180167,ICTV19790764,invertebrates,Antheraea mylitta cypovirus 4,1,1
+A9UL21,387,Bin4_gt250,73.59,ColabFold-AF2,73,76,667093,ICTV201907547,vertebrates,Broome reovirus,1,1
+A0A513QB95,137,Bin2_96_155,88.04,ColabFold-AF2,189,194,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+H6BDX6,1211,Bin4_gt250,74.22,ColabFold-AF2,58,88,1004049,NA,NA,Spissistilus festinus reovirus,1,1
+A0AAX2ZAR4,727,Bin4_gt250,76.27,ColabFold-AF2,7,33,2876924,NA,NA,Cystovirus CAP5,1,1
+A0A075DW29,269,Bin4_gt250,90.35,ColabFold-AF2,127,162,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0AAU7LKI0,83,Bin1_61_95,77.55,ColabFold-AF2,62,65,3138862,NA,NA,Slender scalyhead reovirus,1,1
+A0A7H1D338,1032,Bin4_gt250,75.49,ColabFold-AF2,15,92,2771483,NA,NA,Thrips tabaci associated reovirus 1,1,1
+A0A0G2SJS3,91,Bin1_61_95,80.69,ColabFold-AF2,617,625,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+B5L4L2,256,Bin4_gt250,80.92,ColabFold-AF2,104,108,86062,ICTV19740117,"invertebrates, vertebrates",African horse sickness virus 8 (AHSV-8),1,1
+Q8JU48,367,Bin4_gt250,77.71,ColabFold-AF2,82,85,128987,ICTV19901116,vertebrates,Grass carp reovirus,1,1
+A0A2U9I6A5,54,Bin0_le60,74.03,ColabFold-AF2,57,58,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+U5YM28,69,Bin1_61_95,70.87,ColabFold-AF2,69,73,1417760,NA,NA,Feline rotavirus Viseu,1,1
+A0A8A5D6J0,248,Bin3_156_250,70.18,ColabFold-AF2,75,83,1340801,NA,NA,Bat rotavirus,1,1
+A0A8E7C1M7,44,Bin0_le60,83.95,ColabFold-AF2,43,44,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A513QAU0,156,Bin3_156_250,70.68,ColabFold-AF2,67,69,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A023SCZ8,225,Bin3_156_250,81.18,ColabFold-AF2,326,333,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A023UGM6,67,Bin1_61_95,76.46,ColabFold-AF2,105,107,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+D0W010,75,Bin1_61_95,70.79,ColabFold-AF2,590,596,10943,ICTV19911426,vertebrates,Human rotavirus C,1,1
+A0AAE9KSF9,876,Bin4_gt250,87.28,ColabFold-AF2,113,656,2933673,NA,NA,Bactrocera dorsalis orbivirus isolate Zt,1,1
+A0A6B9V2L5,47,Bin0_le60,92.48,ColabFold-AF2,343,345,1906931,NA,NA,Human rotavirus,1,1
+A0A3G1DLL2,80,Bin1_61_95,71.82,ColabFold-AF2,89,97,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A0A0PAA6,156,Bin3_156_250,80.03,ColabFold-AF2,97,99,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+D7R9N3,356,Bin4_gt250,84.28,ColabFold-AF2,12,48,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+Q85661,21,Bin0_le60,84.39,ColabFold-AF2,2,3,10885,ICTV19982435,vertebrates,Reovirus type 2 (strain D5/Jones) (T2J) (Mammalian orthoreovirus 2),1,1
+Q85667,21,Bin0_le60,91.28,ColabFold-AF2,9,11,538123,ICTV19982435,vertebrates,Mammalian orthoreovirus 3,1,1
+A0AAE9HJ74,230,Bin3_156_250,84.68,ColabFold-AF2,3,55,2933671,NA,NA,Bactrocera dorsalis orbivirus isolate Bt,1,1
+A0A7T4S0A3,215,Bin3_156_250,70.22,ColabFold-AF2,163,168,2798293,ICTV20143527,vertebrates,Chestnut teal rotavirus F,1,1
+A0A6G5YP13,253,Bin4_gt250,91.67,ColabFold-AF2,2568,4313,2584979,NA,NA,Cystoviridae sp,1,1
+K4EN89,44,Bin0_le60,71.05,ColabFold-AF2,87,89,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A6G5YNY0,181,Bin3_156_250,94.81,ColabFold-AF2,1546,3233,2584979,NA,NA,Cystoviridae sp,1,1
+A0AB38Z1P1,178,Bin3_156_250,89.55,ColabFold-AF2,12174,14293,3078399,NA,NA,Canhano reovirus,1,1
+A0A7L9DJB5,583,Bin4_gt250,75.79,ColabFold-AF2,94,99,2153377,NA,NA,Piscine orthoreovirus 3,1,1
+A0A2P1GNR3,1280,Bin4_gt250,77.44,ColabFold-AF2,54,495,2116342,NA,NA,Wenling scaldfish reovirus,1,1
+A0A650D797,373,Bin4_gt250,81.53,ColabFold-AF2,1292,1321,2682575,ICTV202420629,vertebrates,Rotavirus K,1,1
+A0A0A7E6A5,1104,Bin4_gt250,73.43,ColabFold-AF2,66,74,1577776,NA,NA,Dendrolimus punctatus cypovirus 22,1,1
+A0A8E8PGV0,647,Bin4_gt250,78.05,ColabFold-AF2,84,87,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+A0A1W7HFH9,243,Bin3_156_250,81.08,ColabFold-AF2,270,274,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A0P0J4X3,159,Bin3_156_250,85.74,ColabFold-AF2,69,74,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A9E7BQI5,231,Bin3_156_250,88.49,ColabFold-AF2,12,38,2876922,NA,NA,Cystovirus CAP3,1,1
+A2RQI7,310,Bin4_gt250,74.66,ColabFold-AF2,15,17,288891,NA,NA,Tobacco leaf enation phytoreovirus,1,1
+A0A8F2VV53,137,Bin2_96_155,87.57,ColabFold-AF2,108,112,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A3G1DLV9,172,Bin3_156_250,84.19,ColabFold-AF2,120,128,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+Q98814,79,Bin1_61_95,70.04,ColabFold-AF2,156,160,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+B6REZ6,364,Bin4_gt250,82.16,ColabFold-AF2,94,99,529100,ICTV201907548,vertebrates,Psittacine orthoreovirus SRK/Germany/2007,1,1
+A0A513X2S1,131,Bin2_96_155,79.25,ColabFold-AF2,565,576,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A2L0V1X0,99,Bin2_96_155,85.38,ColabFold-AF2,160,165,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A0H4FUZ7,100,Bin2_96_155,78.84,ColabFold-AF2,34,36,1459003,NA,NA,Pteropine orthoreovirus,1,1
+A0A4D6DRI7,69,Bin1_61_95,79.73,ColabFold-AF2,150,154,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7T4S089,161,Bin3_156_250,84.07,ColabFold-AF2,50,53,2798289,NA,NA,Pacific black duck orthoreovirus,1,1
+Q4G678,66,Bin1_61_95,80.9,ColabFold-AF2,134,137,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A1C7A6D7,233,Bin3_156_250,88.3,ColabFold-AF2,101,106,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A3G5ECW7,150,Bin2_96_155,76.15,ColabFold-AF2,157,163,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+Q65743,293,Bin4_gt250,84.54,ColabFold-AF2,212,219,45029,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 16,1,1
+A0A0G2Y744,156,Bin3_156_250,85.22,ColabFold-AF2,120,128,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A3G1DLL1,119,Bin2_96_155,74.73,ColabFold-AF2,73,82,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+B5TB81,57,Bin0_le60,80.26,ColabFold-AF2,435,440,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A223PIL5,81,Bin1_61_95,74.96,ColabFold-AF2,103,204,2026603,NA,NA,Anopheles annulipes orbivirus,1,1
+A0A1L4A1H9,104,Bin2_96_155,85.54,ColabFold-AF2,108,112,1925745,NA,NA,Bat orbivirus,1,1
+A0A220QLZ6,66,Bin1_61_95,77.1,ColabFold-AF2,85,89,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A0K0NP79,485,Bin4_gt250,70.55,ColabFold-AF2,67,122,1662314,NA,NA,Cherax quadricarinatus reovirus,1,1
+A0A7D7QKZ0,886,Bin4_gt250,76.45,ColabFold-AF2,1785,2372,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A3G1DLW6,681,Bin4_gt250,84.64,ColabFold-AF2,230,245,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+D7R9S1,23,Bin0_le60,74.05,ColabFold-AF2,12,14,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+Q8JQ61,24,Bin0_le60,92.4,ColabFold-AF2,130,131,10970,NA,NA,Rotavirus sp,1,1
+A0A1L6KW61,104,Bin2_96_155,76.89,ColabFold-AF2,77,80,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A2L0VWK7,573,Bin4_gt250,75.6,ColabFold-AF2,111,224,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A8E7F1U2,31,Bin0_le60,78.28,ColabFold-AF2,39,40,1348384,ICTV20143529,vertebrates,Rotavirus H,1,1
+A0A514D228,73,Bin1_61_95,84.15,ColabFold-AF2,5,9,2584979,NA,NA,Cystoviridae sp,1,1
+A0A7D9MU65,388,Bin4_gt250,84.61,ColabFold-AF2,95,99,197780,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 8,1,1
+B5L4K0,288,Bin4_gt250,86.04,ColabFold-AF2,113,123,86062,ICTV19740117,"invertebrates, vertebrates",African horse sickness virus 8 (AHSV-8),1,1
+M1IMR6,185,Bin3_156_250,87.74,ColabFold-AF2,328,335,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A2U9I593,76,Bin1_61_95,70.72,ColabFold-AF2,56,58,183407,ICTV20143528,vertebrates,Rotavirus G,1,1
+A0A3G1DLX3,361,Bin4_gt250,74.04,ColabFold-AF2,177,187,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+Q9IUI1,82,Bin1_61_95,85.44,ColabFold-AF2,240,243,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A513QBA5,219,Bin3_156_250,81.16,ColabFold-AF2,376,383,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A513QBB4,219,Bin3_156_250,72.16,ColabFold-AF2,291,298,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A513QAB8,210,Bin3_156_250,75.55,ColabFold-AF2,559,571,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+A0A0E3SXT4,1217,Bin4_gt250,75.36,ColabFold-AF2,59,100,1640277,NA,NA,Grapevine Cabernet Sauvignon reovirus,1,1
+A0A1S6PCZ5,874,Bin4_gt250,89.13,ColabFold-AF2,23,557,1963252,NA,NA,Morris orbivirus,1,1
+A0A3G1DLK8,102,Bin2_96_155,80.38,ColabFold-AF2,35,39,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A6B9QR44,116,Bin2_96_155,87.26,ColabFold-AF2,76,79,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+A0A7T7DMB3,99,Bin2_96_155,86.77,ColabFold-AF2,27,29,351073,ICTV19982435,vertebrates,Mammalian orthoreovirus,1,1
+A0A023UK93,96,Bin2_96_155,75.91,ColabFold-AF2,121,126,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A240EUU7,157,Bin3_156_250,71.97,ColabFold-AF2,148,153,36423,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 3,1,1
+B9ZZQ8,204,Bin3_156_250,82.71,ColabFold-AF2,79,98,557218,NA,NA,Diaphorina citri reovirus,1,1
+A0A3G1U0P1,180,Bin3_156_250,79.05,ColabFold-AF2,88,92,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+W8JYF7,41,Bin0_le60,91.33,ColabFold-AF2,9,59,10879,ICTV19760719,bacteria,Cystovirus phi6,1,1
+A0A6G7NTQ6,360,Bin4_gt250,72.02,ColabFold-AF2,232,239,10943,ICTV19911426,vertebrates,Human rotavirus C,1,1
+A0A679DQ18,333,Bin4_gt250,71.3,ColabFold-AF2,87,92,2589880,NA,NA,Shrew orthoreovirus MpR12-58,1,1
+A0A097DCG3,327,Bin4_gt250,74.8,ColabFold-AF2,80,86,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+A0A7D6C6R1,279,Bin4_gt250,81.05,ColabFold-AF2,190,195,40051,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus,1,1
+A0A565DM62,203,Bin3_156_250,90.13,ColabFold-AF2,95,100,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+K4EPL9,29,Bin0_le60,71.47,ColabFold-AF2,73,75,10941,ICTV19780598,vertebrates,Human rotavirus A,1,1
+D7UT26,210,Bin3_156_250,79.87,ColabFold-AF2,61,64,557218,NA,NA,Diaphorina citri reovirus,1,1
+Q0ZBN1,44,Bin0_le60,71.79,ColabFold-AF2,404,407,370529,ICTV19780598,vertebrates,Human rotavirus P[8],1,1
+A0A1W5LU27,101,Bin2_96_155,72.61,ColabFold-AF2,109,112,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+K7NXM4,138,Bin2_96_155,75.82,ColabFold-AF2,199,206,35327,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 1,1,1
+A0A3G1RPD6,278,Bin4_gt250,75.95,ColabFold-AF2,150,154,335100,ICTV19911427,vertebrates,Rotavirus D,1,1
+Q8B8X0,262,Bin4_gt250,80.6,ColabFold-AF2,40,41,40050,ICTV19740117,"invertebrates, vertebrates",African horse sickness virus (AHSV) (Orbivirus alphaequi),1,1
+A0A0S2EGN7,1262,Bin4_gt250,82.93,ColabFold-AF2,103,106,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+A0A0D3Q286,319,Bin4_gt250,75.87,ColabFold-AF2,280,290,10967,ICTV19780598,vertebrates,Porcine rotavirus A,1,1
+A0A0C5PRN3,726,Bin4_gt250,81.32,ColabFold-AF2,84,87,128987,ICTV19901116,vertebrates,Grass carp reovirus,1,1
+A0A0G2YAQ6,119,Bin2_96_155,72.01,ColabFold-AF2,132,139,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A6M3SLB1,871,Bin4_gt250,89.03,ColabFold-AF2,122,123,2729576,NA,NA,CHeRI orbivirus 3-4,1,1
+A0A9E6X946,383,Bin4_gt250,80.49,ColabFold-AF2,100,331,2876923,NA,NA,Cystovirus CAP4,1,1
+D9IU51,31,Bin0_le60,93.74,ColabFold-AF2,75,76,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A6G5YNZ2,35,Bin0_le60,85.11,ColabFold-AF2,4,6,2584979,NA,NA,Cystoviridae sp,1,1
+A0A060A276,637,Bin4_gt250,88.94,ColabFold-AF2,146,349,197780,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus 8,1,1
+A0AAU7LLZ5,416,Bin4_gt250,81.49,ColabFold-AF2,84,85,3138863,NA,NA,Spot-less plunderfish reovirus,1,1
+A0N075,249,Bin3_156_250,82.48,ColabFold-AF2,15,17,411854,NA,NA,Homalodisca vitripennis reovirus,1,1
+A0AAE8ZMQ1,241,Bin3_156_250,72.01,ColabFold-AF2,127,129,2895619,NA,NA,Wanken orbivirus,1,1
+A0A9E7VEJ7,1262,Bin4_gt250,75.27,ColabFold-AF2,15,157,2992174,NA,NA,Anagyrus vladimiri reovirus,1,1
+I1ST10,334,Bin4_gt250,79.51,ColabFold-AF2,91,96,1026938,NA,NA,White bream reovirus,1,1
+C5J436,57,Bin0_le60,80.36,ColabFold-AF2,63,66,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A3G1DMA5,45,Bin0_le60,74.54,ColabFold-AF2,85,89,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+Q7T6W9,61,Bin1_61_95,96.0,ColabFold-AF2,434,439,10937,NA,NA,Equine rotavirus,1,1
+A0A8F7KMD5,296,Bin4_gt250,81.36,ColabFold-AF2,73,82,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+Q91IE9,1075,Bin4_gt250,83.64,ColabFold-AF2,82,97,165429,ICTV19962064,invertebrates,Lymantria dispar cypovirus 14,1,1
+A0A3G1DLW5,534,Bin4_gt250,71.38,ColabFold-AF2,135,141,28876,ICTV19911425,vertebrates,Rotavirus B,1,1
+A0A3G1DLX7,165,Bin3_156_250,86.32,ColabFold-AF2,126,134,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+A0A2Z5FI73,915,Bin4_gt250,81.34,ColabFold-AF2,93,99,2268421,NA,NA,Pangasius aquareovirus,1,1
+A0A385LMP1,1285,Bin4_gt250,70.54,ColabFold-AF2,58,123,1986950,NA,NA,Daphnis nerii cypovirus,1,1
+C6ZNX8,533,Bin4_gt250,72.15,ColabFold-AF2,176,186,10922,ICTV19780598,vertebrates,Simian rotavirus,1,1
+A0A513QAX8,174,Bin3_156_250,70.36,ColabFold-AF2,80,89,449582,ICTV19911425,vertebrates,Porcine rotavirus B,1,1
+A0A482LUU8,125,Bin2_96_155,77.89,ColabFold-AF2,106,110,2560014,NA,NA,Xinjiang tick orbivirus,1,1
+A0A3G1DLV0,83,Bin1_61_95,77.15,ColabFold-AF2,148,152,36427,ICTV19911426,vertebrates,Rotavirus C,1,1
+Q1HNL9,98,Bin2_96_155,80.13,ColabFold-AF2,115,117,384363,ICTV19740118,"invertebrates, vertebrates",Bluetongue virus isolate Kol-2,1,1
+A0A3G1U0N9,403,Bin4_gt250,76.75,ColabFold-AF2,84,85,1157337,ICTV20154226,vertebrates,Piscine orthoreovirus,1,1
+A0A513QAW4,469,Bin4_gt250,76.24,ColabFold-AF2,103,110,10968,ICTV19911426,vertebrates,Porcine rotavirus C,1,1
+C4MYG6,94,Bin1_61_95,87.91,ColabFold-AF2,73,74,464979,NA,NA,Middle Point orbivirus,1,1
+A0A0N9QZH4,128,Bin2_96_155,75.97,ColabFold-AF2,127,130,10927,ICTV19780598,vertebrates,Bovine rotavirus,1,1
+A0A1B1LZA0,1088,Bin4_gt250,86.52,ColabFold-AF2,221,237,28875,ICTV19780598,vertebrates,Rotavirus A,1,1
+B6E5Z7,193,Bin3_156_250,72.13,ColabFold-AF2,135,138,10943,ICTV19911426,vertebrates,Human rotavirus C,1,1
