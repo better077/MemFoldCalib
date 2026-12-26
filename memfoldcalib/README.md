@@ -1,48 +1,63 @@
 # MemFoldCalib
 
-Topology-stratified statistical calibration for short and polytopic membrane protein structure searches (v0.1.0).
+Topology-stratified statistical calibration and exploratory reference null distributions for short and polytopic membrane protein structure searches (**v0.2.0**).
 
-`MemFoldCalib` implements the calibration protocol specified in our pre-registered `SAP v3.1.2` framework:
-- **Dual conservative p-values**: takes `max(E / N_db, p_GPD_or_ECDF)` per `(topology × length_bin)` stratum, preventing false-positive inflation caused by calibrating multi-pass transmembrane bundles against soluble globular background distributions.
-- **Discrete-aware GPD tail validation**: fits a Generalized Pareto Distribution (`u = p98`, with fallback to `p95`/`p90` for small pools) and validates held-out exceedances using 200× `U(-0.5, 0.5)` jittered Kolmogorov–Smirnov testing plus empirical exceedance ratio checks, automatically falling back to ECDF p-values when the fit fails.
-- **Conservative mismatched-topology handling**: assigns `max(p_query_stratum, p_target_stratum)` for cross-topology pairs.
-- **Post-alignment shorter-chain coverage & Tier-B membrane track**: filters on `alnlen / min(L_q, L_t) >= 0.60` (not query-only `--cov-mode 2`) and separates alignments with `max(f1, f2) >= 0.50` `tmbed` TM overlap into a stricter `Tier-B` (`q <= 0.001`) track.
-- **Protein-node cluster bootstrap FPR CIs**: quantifies held-out FPR uncertainty at the protein-node level to avoid pair-level pseudoreplication.
+> **Important Version & Pre-Registration Note:** The immutable pre-registration snapshot (`v3.1.3-prereg`, `MemFoldCalib v0.1.1`) is archived at [Zenodo DOI: `10.5281/zenodo.25607272`](https://doi.org/10.5281/zenodo.25607272). Release **`v0.2.0`** is a subsequent software update bundling the post-hoc exploratory `afdb5layer` reference null distributions, domain-of-applicability warnings, vectorized scoring, and end-to-end regression tests.
 
-## Installation
+## Domain of Applicability (`--pretrained afdb5layer`)
+
+The bundled `afdb5layer` JSON contains **exploratory reference null distributions** (NOT calibrated universal discovery thresholds):
+- **Engine & mode**: `Foldseek 11.b853a93` with `--alignment-type 2` (3Di+AA bitscores).
+- **Length range**: `45–250 aa` (AFDB v6 cellular Swiss-Prot; `Polytopic_ge3TM` maps onto `>=4-TM` cellular fits with no `45–95 aa` bin).
+- **Sample size**: fitted on **`60–90` cellular proteins per topology class** (`0TM=90`, `1TM=87`, `2TM=75`, `Polytopic_ge3TM=60`) with five-layer homology exclusion (Pfam, Pfam Clan, InterPro, Gene3D/CATH, SUPFAM).
+- **Empirical validity limit**: in post-hoc `BFVD v3` transfer diagnostics, `afdb5layer` improved `0-TM` calibration at `α = 10⁻³` (`1.14×` in-domain `45–250 aa`, `1.70×` overall), **but failed at extreme discovery thresholds** (`p* = 3.785 × 10⁻⁶`: `25.4×` in-domain, `199.5×` for `>250 aa` out-of-domain pairs). **Do NOT use `afdb5layer` for tail extrapolation below `α = 10⁻³` or below each stratum's `p_floor`.**
+- `MemFoldCalib` automatically emits explicit runtime warnings when input rows exceed `45–250 aa`, use `Polytopic_ge3TM`, or produce `p_cons < 10⁻³`.
+
+## Installation & Tests
 
 ```bash
 pip install -e .
-python3 -m unittest discover -s tests -v
+cd memfoldcalib
+python3 -m unittest discover -s tests -v   # 11 tests incl. end-to-end fixture regression
 ```
 
 ## Quick Start
 
+### 1. Exploratory scoring against bundled `afdb5layer` reference nulls
 ```bash
-# 1. Fit topology-stratified null models from non-homologous decoys
+# Inspect bundled reference models, sample sizes, p_floor, and domain limits
+memfoldcalib list-pretrained
+
+# Score Foldseek FS2 hits (automatically prints domain-of-applicability warnings to stderr)
+memfoldcalib calibrate \
+  --hits-tsv hits.tsv \
+  --pretrained afdb5layer \
+  --n-db 309885 \
+  --tmbed-pred queries_targets.pred \
+  --out-tsv hits_calibrated.tsv
+```
+
+### 2. Custom topology-stratified null fitting (Foldseek, Reseek v3.01 `-log10(p)`, etc.)
+```bash
 memfoldcalib fit-null \
   --decoy-tsv decoys.tsv \
   --out-model null_models.json \
   --out-audit ks_audit.csv
 
-# 2. Calibrate Foldseek hits (optionally adding tmbed predictions for Tier-B assignment)
 memfoldcalib calibrate \
   --hits-tsv hits.tsv \
   --model-json null_models.json \
-  --n-db 5776417 \
-  --tmbed-pred queries_targets.pred \
+  --n-db 309885 \
   --out-tsv hits_calibrated.tsv
 
-# 3. Audit held-out decoy FPR with protein-node cluster bootstrap 95% CIs
 memfoldcalib audit-fpr \
   --calibrated-tsv decoys_calibrated.tsv \
   --out-csv fpr_audit.csv
 ```
 
-## Input Formats
+## Reproducing `afdb5layer_fs2_models.json`
 
-- `decoy-tsv`: tab-separated with columns `id1, id2, stratum, bits`
-- `hits-tsv`: tab-separated with columns `query, target, qlen, tlen, alnlen, bits, evalue, q_stratum, t_stratum` (plus optional `qstart, qend, tstart, tend` when `--tmbed-pred` is provided)
+`scripts/F_02_export_afdb5layer_pretrained_json.py` accepts explicit CLI paths (`--manifest`, `--orig-tsv`, `--ref-csv`, `--out-json`, `--skip-ref-check`) to export the lossless-compressed `fit_scores_counts` JSON from Part I `V2_03e_manifest_r4_audited.csv` and `fs2_orig_vs_orig.tsv`.
 
 ## License
 

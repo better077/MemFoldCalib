@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "memfoldcalib"
-version = "0.1.1"
+version = "0.2.0"
 description = "Topology-stratified statistical calibration for short and polytopic membrane protein structure searches."
 readme = "README.md"
 license = "MIT"
@@ -18,9 +18,16 @@ dependencies = [
     "pandas>=2.0",
 ]
 
+[project.urls]
+Repository = "https://github.com/better077/MemFoldCalib"
+Preregistration = "https://doi.org/10.5281/zenodo.25607272"
+
 [project.scripts]
 memfoldcalib = "memfoldcalib.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["memfoldcalib*"]
+
+[tool.setuptools.package-data]
+memfoldcalib = ["data/*.json"]
