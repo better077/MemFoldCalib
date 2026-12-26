@@ -1,0 +1,6 @@
+category,n_directed_pairs,frac_0TM,frac_any_gt250aa,median_bits,median_prob,median_evalue_v3
+Transfer_Candidates_Total,46754,1.0,0.9901398810796938,122.0,1.0,0.003879091849234393
+Community_Baseline_BFVDv3_Total,20937,,,,,
+Both_Transfer_and_Baseline,18217,1.0,0.9933578525553055,167.0,1.0,4.25003816254417e-05
+Transfer_Only_Not_In_Baseline,28537,1.0,0.9880856432000561,101.0,1.0,0.033291965606595995
+Baseline_Only_Not_In_Transfer,2720,,,,,

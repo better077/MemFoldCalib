@@ -1,0 +1,24 @@
+category,item,count,note
+N_db_Check,target_hc_nr30_conf_db_entries,309885,"index=309,885; conf_hc=309,885; BFVDv3/N_db=18.6405x"
+N_db_Check,BFVD_v3_total_entries,5776417,Used ONLY to scale E_v3 for Community Baseline
+Pair_Flow,aln_all_tsv_raw_lines,-1,"log_recorded_only (raw aln_all.tsv deleted post-split; V2_04_04 log recorded 205,685,651 alignments)"
+Pair_Flow,hits_decoys_dual_realm_rows,1780858,Track1 + Track2 directed hit rows before dedup/cleaning
+Pair_Flow,hits_spikein_viral_rows,3142454,"63 viral spike-in queries vs 309,885 targets"
+Pair_Flow,hits_dsrna_queries_rows,23727411,"686 Duplornaviricota queries vs 309,885 targets"
+Pair_Flow,named_subset_hits_sum,28650723,Sum of retained decoy + spike-in + dsRNA gzipped tables
+Pair_Flow,unretained_aln_all_residual,177034928,"log_recorded_only; residual = 5,781 decoy queries hitting 304,104 non-decoy targets + cross-split/same-family/self-hits discarded during streaming split, unused downstream"
+Length_Distribution_BFVDv3,lt45aa,252951,"4.38% of 5,776,417 BFVD v3 entries"
+Length_Distribution_BFVDv3,45_250aa,3237636,"56.05% of 5,776,417 BFVD v3 entries"
+Length_Distribution_BFVDv3,gt250aa,2285830,"39.57% of 5,776,417 BFVD v3 entries"
+Length_Distribution_ConfHC_nr30,lt45aa,29225,"9.43% of 309,885 conf_hc_nr30 entries"
+Length_Distribution_ConfHC_nr30,45_250aa,219104,"70.70% of 309,885 conf_hc_nr30 entries"
+Length_Distribution_ConfHC_nr30,gt250aa,61556,"19.86% of 309,885 conf_hc_nr30 entries"
+Track1_Holdout,dedup_raw_hit_pairs,596543,Unique directed Track1 Holdout hit pairs
+Track1_Holdout,removed_polyprotein_hit_pairs,79258,Layer (a)
+Track1_Holdout,removed_mmseqs_self_E1,171,Layer (b)
+Track1_Holdout,removed_shared_sprot_E1e3,39,Layer (c)
+Track1_Holdout,removed_shared_EC,124,Layer (d-EC)
+Track1_Holdout,removed_shared_keyword,1525,Layer (d-keyword)
+Track1_Holdout,clean_hit_pairs_evaluated,515426,Zero-score non-hits remain in analytical denominator
+Track1_Holdout,frozen_sameTM_total_pairs,3973118,"Matches Table 2 clean_denominators.csv exact sum (3,973,118)"
+Track1_Holdout,pair_filtered_hit_excl_sameTM,1705,Non-polyprotein hit pairs removed by Layers (b)-(d)
