@@ -1,0 +1,7 @@
+query	target	qlen	tlen	qstart	qend	tstart	tend	alnlen	bits	evalue	q_stratum	t_stratum	tm_aln_frac_max
+q_0tm_in	t_0tm_in	120	130	1	96	5	100	96	18.0	1.0e-3	0TM	0TM	0.0
+q_1tm_in	t_1tm_in	140	150	1	105	1	105	105	24.0	1.0e-4	1TM	1TM	0.2
+q_2tm_in	t_2tm_in	180	175	10	135	5	130	126	32.0	1.0e-4	2TM	2TM	0.3
+q_4tm_in	t_4tm_in	210	220	1	168	1	168	168	40.0	1.0e-5	Polytopic_ge3TM	Polytopic_ge3TM	0.75
+q_ood_long	t_ood_long	420	450	1	300	1	300	300	60.0	1.0e-6	0TM	0TM	0.0
+q_floor_hi	t_floor_hi	150	160	1	140	1	140	140	250.0	1.0e-12	0TM	Polytopic_ge3TM	0.0
